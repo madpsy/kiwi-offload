@@ -1,0 +1,9 @@
+#!/bin/sh
+# the card's part of the login message (/etc/update-motd.d/60-web888; run as root at each login)
+if systemctl is-enabled --quiet web888-firstboot.service 2>/dev/null; then
+    if [ "$(systemctl is-active web888-firstboot.service)" = failed ]; then printf '\n The first start could not install kiwi-offload: less /var/log/web888-firstboot.log\n\n'
+    else printf '\n First start: kiwi-offload is still being installed. It takes a few minutes; then log in again.\n\n'; fi
+fi
+if [ "$(grep ^debian: /etc/shadow | cut -d: -f2)" = "$(cat /etc/web888-default 2>/dev/null)" ]; then
+    printf ' *** This login still has the default password, which is public. Change it now:  passwd ***\n\n'
+fi

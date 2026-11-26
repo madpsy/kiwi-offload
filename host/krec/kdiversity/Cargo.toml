@@ -1,0 +1,20 @@
+[package]
+name = "kdiversity"
+description = "Diversity reception with two kiwi-offload KiwiSDRs: a common reference carrier keeps them in phase; null or peak in the passband"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ko-proto = { path = "../ko-proto" }
+ko-dsp = { path = "../ko-dsp" }
+ko-gui = { path = "../ko-gui" }
+ko-decode = { path = "../ko-decode" }
+ko-wav = { path = "../ko-wav" }
+serde = { version = "1", features = ["derive"] }
+eframe = { version = "0.37", features = ["persistence"] }
+rustfft = "6"
+serde_json = "1"
+regex = "1"
+tungstenite = "0.26"
+

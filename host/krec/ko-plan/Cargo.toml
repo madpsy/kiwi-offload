@@ -1,0 +1,10 @@
+[package]
+name = "ko-plan"
+description = "Band plans and kbridge's allocation rules: what a set of bands costs and whether the Kiwi will take it"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ko-proto = { path = "../ko-proto" }
+serde = { version = "1", features = ["derive"] }

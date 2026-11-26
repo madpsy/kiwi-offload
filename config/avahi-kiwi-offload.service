@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<!-- kiwi-offload on the local network (DNS-SD): lets host programs find the box without its address. The service's
+     port is kbridge's host port; kweb's page is at the kweb port. tools/install.sh fills in @KWEB_PORT@ and @VERSION@
+     and puts this in /etc/avahi/services/kiwi-offload.service when avahi-daemon is installed. -->
+<service-group>
+  <name replace-wildcards="yes">kiwi-offload on %h</name>
+  <service>
+    <type>_kiwi-offload._tcp</type>
+    <port>9073</port>
+    <txt-record>product=kiwi-offload</txt-record>
+    <txt-record>version=@VERSION@</txt-record>
+    <txt-record>kbridge=9073</txt-record>
+    <txt-record>kweb=@KWEB_PORT@</txt-record>
+  </service>
+</service-group>

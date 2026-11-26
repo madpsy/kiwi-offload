@@ -1,0 +1,11 @@
+[package]
+name = "ko-wav"
+description = "I/Q WAV files with their metadata: 16-bit stereo at the slice's own rate, RF64 past 4 GB, auxi + kofl chunks"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ko-proto = { path = "../ko-proto" }

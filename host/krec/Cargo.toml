@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["ko-proto", "ko-plan", "ko-wav", "ko-dsp", "ko-nr", "ko-decode", "ko-gui", "krec", "kdiversity"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

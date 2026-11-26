@@ -1,0 +1,29 @@
+# kiwi-offload-pps.service on a FlyDog (Raspberry Pi): the GPS 1 PPS input as /dev/pps0, before chrony starts, and
+# chrony's PPS refclock with it. The FlyDog image (gateware built with --flydog) drives the pulse on the FPGA's EWP pin,
+# wired to the Pi's GPIO 23: the Pi's pps-gpio overlay, loaded at run time with dtoverlay (no change to
+# /boot/config.txt). chronyd exits if a PPS refclock's device is missing, so the refclock line lives in its own file,
+# written only once /dev/pps0 exists (and removed if it does not): chrony then never points at a missing device.
+# /dev/pps0 is waited for up to 30 s, with pps_gpio loaded first (on a KiwiSDR at boot udev loaded it ~24 s late).
+# tools/install.sh installs this as kiwi-offload-pps.service on a Raspberry Pi (config/kiwi-offload-pps.service on
+# the Beagle).
+[Unit]
+Description=kiwi-offload GPS 1 PPS input (pps-gpio on GPIO 23, FlyDog)
+Before=chrony.service
+After=local-fs.target sys-kernel-config.mount
+Wants=sys-kernel-config.mount
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c 'C=/etc/chrony/conf.d/kiwi-offload-pps.conf; \
+  if ! test -e /dev/pps0; then \
+    modprobe pps-gpio 2>/dev/null; \
+    dtoverlay pps-gpio gpiopin=23 || echo "dtoverlay pps-gpio gpiopin=23 failed"; \
+    i=0; while ! test -e /dev/pps0 && test $$i -lt 150; do sleep 0.2; i=$$((i + 1)); done; fi; \
+  if test -e /dev/pps0; then \
+    printf "%%s\\n" "# written by kiwi-offload-pps.service: the GPS 1 PPS (FlyDog: the FPGA EWP pin on GPIO 23), numbered by the GPS refclock" \
+      "refclock PPS /dev/pps0 lock GPS refid PPS poll 4 precision 1e-7 prefer" > $$C; \
+  else rm -f $$C; echo "no /dev/pps0: chrony uses GPS alone"; fi'
+
+[Install]
+WantedBy=multi-user.target

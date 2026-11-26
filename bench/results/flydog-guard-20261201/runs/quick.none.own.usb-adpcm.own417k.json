@@ -1,0 +1,709 @@
+{
+ "id": "quick.none.own.usb-adpcm.own417k",
+ "suite": "quick",
+ "kind": "ramp",
+ "spec": {
+  "suite": "quick",
+  "kind": "ramp",
+  "host": "none",
+  "pattern": "own",
+  "profile": "usb/adpcm",
+  "id": "quick.none.own.usb-adpcm.own417k",
+  "patch": {
+   "kweb": {
+    "own_max": 13,
+    "own_width": 417
+   }
+  },
+  "tag": "own417k"
+ },
+ "started": "2026-12-01T15:37:12.400Z",
+ "host_setup": "no host",
+ "config": {
+  "host": {
+   "slices": null
+  },
+  "pool": {
+   "host_ddcs": 13,
+   "web_ddcs": 13
+  },
+  "kweb": {
+   "max_users": 64,
+   "vfo_per_user": 4,
+   "vfo_max": 64,
+   "max_sources": 3,
+   "own_max": 13,
+   "own_width": 417,
+   "linger": 0,
+   "free_window": "on",
+   "free_centre": 14175,
+   "free_width": 208,
+   "max_width": 417,
+   "show_host_slices": "on",
+   "default_source": "40m",
+   "cpu_reserve": 15,
+   "sharp_ssb_filters": "on",
+   "zoom_waterfall": "on",
+   "zoom_snapshots": "on"
+  },
+  "windows": [
+   {
+    "name": "40m",
+    "centre": 7100,
+    "width": 200
+   },
+   {
+    "name": "30m",
+    "centre": 10125,
+    "width": 50
+   },
+   {
+    "name": "20m",
+    "centre": 14175,
+    "width": 350
+   },
+   {
+    "name": "17m",
+    "centre": 18118,
+    "width": 104
+   },
+   {
+    "name": "15m",
+    "centre": 21225,
+    "width": 450
+   },
+   {
+    "name": "12m",
+    "centre": 24940,
+    "width": 104
+   },
+   {
+    "name": "10m",
+    "centre": 28250,
+    "width": 500
+   }
+  ]
+ },
+ "host_grants": {
+  "requested": 0
+ },
+ "admin": {
+  "seconds": 10,
+  "cpu_busy": {
+   "mean": 19.7,
+   "min": 16,
+   "p50": 21,
+   "p95": 21,
+   "max": 21,
+   "n": 10
+  },
+  "cpu_free": {
+   "mean": 50.28,
+   "min": 44.7,
+   "p50": 50.9,
+   "p95": 53.61,
+   "max": 53.7,
+   "n": 10
+  },
+  "guard": true,
+  "reserve": 15,
+  "spi_meas": {
+   "mean": 50.46,
+   "min": 48.56,
+   "p50": 50.93,
+   "p95": 50.94,
+   "max": 50.94,
+   "n": 10
+  },
+  "lanes_meas": {
+   "mean": 0,
+   "min": 0,
+   "p50": 0,
+   "p95": 0,
+   "max": 0,
+   "n": 10
+  },
+  "spi_plan": {
+   "mean": 50.56,
+   "min": 50.56,
+   "p50": 50.56,
+   "p95": 50.56,
+   "max": 50.56,
+   "n": 10
+  },
+  "lanes_plan": {
+   "mean": 0,
+   "min": 0,
+   "p50": 0,
+   "p95": 0,
+   "max": 0,
+   "n": 10
+  },
+  "spi_max": 52,
+  "lanes_max": 0,
+  "ddcs": {
+   "host": 0,
+   "web": 0,
+   "own": 4,
+   "total": 4
+  },
+  "ddcs_max": 4,
+  "ddc_list": [
+   {
+    "ddc": 0,
+    "who": "own",
+    "name": "my receiver",
+    "khz": 306.75,
+    "lane": "spi",
+    "R": 163,
+    "bits": 12,
+    "mbps": 9.35,
+    "users": 1
+   },
+   {
+    "ddc": 1,
+    "who": "own",
+    "name": "my receiver",
+    "khz": 420.17,
+    "lane": "spi",
+    "R": 119,
+    "bits": 12,
+    "mbps": 12.81,
+    "users": 1
+   },
+   {
+    "ddc": 2,
+    "who": "own",
+    "name": "my receiver",
+    "khz": 420.17,
+    "lane": "spi",
+    "R": 119,
+    "bits": 12,
+    "mbps": 12.81,
+    "users": 1
+   },
+   {
+    "ddc": 3,
+    "who": "own",
+    "name": "my receiver",
+    "khz": 420.17,
+    "lane": "spi",
+    "R": 119,
+    "bits": 12,
+    "mbps": 12.81,
+    "users": 1
+   }
+  ],
+  "web_users": 5,
+  "external_users": 0,
+  "host_slices": 0,
+  "windows": [
+   {
+    "name": "my receiver",
+    "state": "active",
+    "users": 1,
+    "width": 420.17,
+    "on": "DDC 1",
+    "cost": 12.8
+   },
+   {
+    "name": "my receiver",
+    "state": "active",
+    "users": 1,
+    "width": 420.17,
+    "on": "DDC 2",
+    "cost": 12.8
+   },
+   {
+    "name": "my receiver",
+    "state": "active",
+    "users": 1,
+    "width": 420.17,
+    "on": "DDC 3",
+    "cost": 12.8
+   },
+   {
+    "name": "my receiver",
+    "state": "active",
+    "users": 1,
+    "width": 306.75,
+    "on": "DDC 0",
+    "cost": 9.5
+   }
+  ],
+  "gps": {
+   "fix": "tracking",
+   "fixes": 0,
+   "used": 0
+  },
+  "samples": 10,
+  "snap": {
+   "fps": {
+    "mean": 0,
+    "min": 0,
+    "p50": 0,
+    "p95": 0,
+    "max": 0,
+    "n": 10
+   },
+   "views": {
+    "mean": 0,
+    "min": 0,
+    "p50": 0,
+    "p95": 0,
+    "max": 0,
+    "n": 10
+   },
+   "users": 0,
+   "ddc": -1,
+   "ask_fps": 10
+  },
+  "procs": {
+   "kbridge": 47.59,
+   "kweb": 27.1
+  },
+  "cpu_split": {
+   "us": 14.4,
+   "ni": 0.2,
+   "sy": 3.1,
+   "id": 81.1,
+   "wa": 0,
+   "hi": 0,
+   "si": 1.2,
+   "st": 0
+  },
+  "hist": {
+   "points": 1,
+   "step": 5,
+   "cpu": 19.53,
+   "cpu_max": 20.81,
+   "load": 1.13,
+   "drops_spi": 0,
+   "drops_lanes": 0,
+   "fifo_spi_max": 39.06,
+   "fifo_lanes_max": 0,
+   "net_rx": 0.05,
+   "net_tx": 0.87,
+   "net_tx_max": 0.92,
+   "gps_acq": 0.8,
+   "ecpu_acq": 76.46,
+   "ecpu_other": 33.57,
+   "events": []
+  }
+ },
+ "host_window": null,
+ "users": [
+  {
+   "id": 2,
+   "src": -1000,
+   "own": true,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.84,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.32,
+     "muted_pct": 0,
+     "kbps": 106.86,
+     "age_ms": {
+      "mean": 92.89,
+      "min": 84.4,
+      "p50": 86.35,
+      "p95": 126.38,
+      "max": 128.98,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.89,
+   "rows_narrow_ps": 0,
+   "kbps": 182.49,
+   "kbps_by": {
+    "wide_waterfall": 55.14,
+    "narrow_waterfall": 0,
+    "audio": 106.86,
+    "status_json": 20.49
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 3,
+   "src": -1001,
+   "own": true,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.84,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.32,
+     "muted_pct": 0,
+     "kbps": 106.86,
+     "age_ms": {
+      "mean": 99.2,
+      "min": 65.79,
+      "p50": 106.28,
+      "p95": 108.46,
+      "max": 119.68,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.89,
+   "rows_narrow_ps": 0,
+   "kbps": 182.5,
+   "kbps_by": {
+    "wide_waterfall": 55.14,
+    "narrow_waterfall": 0,
+    "audio": 106.86,
+    "status_json": 20.5
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 4,
+   "src": -1002,
+   "own": true,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.84,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.32,
+     "muted_pct": 0,
+     "kbps": 106.86,
+     "age_ms": {
+      "mean": 91.48,
+      "min": 80.17,
+      "p50": 81.63,
+      "p95": 121.95,
+      "max": 136.22,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.89,
+   "rows_narrow_ps": 0,
+   "kbps": 182.5,
+   "kbps_by": {
+    "wide_waterfall": 55.14,
+    "narrow_waterfall": 0,
+    "audio": 106.86,
+    "status_json": 20.5
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 5,
+   "src": -1003,
+   "own": true,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 503,
+     "fps": 49.74,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.52,
+     "muted_pct": 0,
+     "kbps": 106.64,
+     "age_ms": {
+      "mean": 100.8,
+      "min": 68.54,
+      "p50": 108.82,
+      "p95": 111.35,
+      "max": 125.66,
+      "n": 125
+     }
+    }
+   ],
+   "rows_wide_ps": 9.89,
+   "rows_narrow_ps": 0,
+   "kbps": 182.28,
+   "kbps_by": {
+    "wide_waterfall": 55.14,
+    "narrow_waterfall": 0,
+    "audio": 106.64,
+    "status_json": 20.5
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  }
+ ],
+ "quality": {
+  "listeners": 4,
+  "vfos": 4,
+  "worst_short_pct": 0.52,
+  "worst_loss_pct": 0,
+  "mean_fps": 49.82,
+  "parked_vfos": 0,
+  "audio_age_ms_p50": 95.77,
+  "audio_age_ms_p95": 126.38,
+  "rows_wide_ps": 9.89,
+  "rows_narrow_ps": 0,
+  "kbps_per_listener": 182.44,
+  "degraded": false
+ },
+ "last": {
+  "windows": [
+   {
+    "name": "my receiver",
+    "width": 420.1681
+   },
+   {
+    "name": "my receiver",
+    "width": 420.1681
+   },
+   {
+    "name": "my receiver",
+    "width": 420.1681
+   },
+   {
+    "name": "my receiver",
+    "width": 306.7485
+   }
+  ],
+  "hostTaps": [],
+  "vfos": [
+   {
+    "f": 6952941,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7134716,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7022373,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7176034,
+    "mode": "usb",
+    "codec": "adpcm"
+   }
+  ],
+  "users": 5
+ },
+ "ramp": {
+  "admitted": 4,
+  "stop": {
+   "at": 5,
+   "what": "source",
+   "reason": "your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m",
+   "trail": [
+    "link full: SPI 50.6 lanes 0.0 Mbit/s + 6.1",
+    "width refused (link full: SPI 50.6 lanes 0.0 Mbit/s + 9.3), trying R=240",
+    "your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m"
+   ],
+   "class": "link"
+  },
+  "steps": [
+   {
+    "n": 1,
+    "busy": 4.7,
+    "free": 74.3,
+    "spi": 15.6,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 1.33,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 2,
+    "busy": 10.7,
+    "free": 65.2,
+    "spi": 28.4,
+    "lanes": 0,
+    "ddcs": 2,
+    "worst_short_pct": 1.38,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 3,
+    "busy": 13.7,
+    "free": 58.5,
+    "spi": 41.2,
+    "lanes": 0,
+    "ddcs": 3,
+    "worst_short_pct": 1.37,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 4,
+    "busy": 15,
+    "free": 52.5,
+    "spi": 50.6,
+    "lanes": 0,
+    "ddcs": 4,
+    "worst_short_pct": 1.38,
+    "worst_loss_pct": 0,
+    "degraded": false
+   }
+  ],
+  "degraded_while_admitting": []
+ },
+ "stop": {
+  "at": 5,
+  "what": "source",
+  "reason": "your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m",
+  "trail": [
+   "link full: SPI 50.6 lanes 0.0 Mbit/s + 6.1",
+   "width refused (link full: SPI 50.6 lanes 0.0 Mbit/s + 9.3), trying R=240",
+   "your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m"
+  ],
+  "class": "link"
+ },
+ "failures": [
+  {
+   "at": 5,
+   "what": "source",
+   "reason": "your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m",
+   "trail": [
+    "link full: SPI 50.6 lanes 0.0 Mbit/s + 6.1",
+    "width refused (link full: SPI 50.6 lanes 0.0 Mbit/s + 9.3), trying R=240",
+    "your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m"
+   ],
+   "class": "link"
+  }
+ ],
+ "limit": {
+  "hit": true,
+  "kind": "refused",
+  "resource": "lanes",
+  "name": "PRU lanes link (3 header pins sampled by the PRUs; kbridge budget lane_max)",
+  "detail": "the next DDC needs 6.1 Mbit/s: lanes 0 + 6.1 > 45, SPI 50.6 + 6.1 > 52 (kweb then said: your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m)",
+  "via": null,
+  "cap": null,
+  "also": []
+ },
+ "evidence": [
+  {
+   "kind": "refused",
+   "what": "source",
+   "res": "lanes",
+   "both": true,
+   "detail": "the next DDC needs 6.1 Mbit/s: lanes 0 + 6.1 > 45, SPI 50.6 + 6.1 > 52 (kweb then said: your receiver can't start now (link full: SPI 50.6 lanes 0.0 Mbit/s + 3.0): back on 40m)"
+  }
+ ],
+ "utilisation": [
+  {
+   "res": "spi",
+   "name": "SPI link (McSPI at 48 MHz; kbridge budget spi_max)",
+   "used": 50.56,
+   "max": 52,
+   "unit": "Mbit/s",
+   "pct": 97.2,
+   "note": "planned 50.56, measured 50.46"
+  },
+  {
+   "res": "total",
+   "name": "Ethernet (100 Mbit/s; kbridge budget 87 Mbit/s for both links)",
+   "used": 50.56,
+   "max": 87,
+   "unit": "Mbit/s",
+   "pct": 58.1
+  },
+  {
+   "res": "fifo",
+   "name": "FPGA FIFOs / DDR rings (drained by the PRUs; whole groups dropped)",
+   "used": 39.06,
+   "max": 100,
+   "unit": "% full (max)",
+   "pct": 39.1,
+   "note": "groups dropped: SPI 0, lanes 0"
+  },
+  {
+   "res": "ddcs",
+   "name": "FPGA DDCs (13: the XC7A35T is ~97 % full)",
+   "used": 4,
+   "max": 13,
+   "unit": "DDCs",
+   "pct": 30.8,
+   "note": "0:own 1:own 2:own 3:own"
+  },
+  {
+   "res": "cpu",
+   "name": "Beagle CPU (one 1 GHz Cortex-A8 core)",
+   "used": 21,
+   "max": 100,
+   "unit": "% (p95 of 1 s)",
+   "pct": 21,
+   "note": "the CPU guard admits up to 85 %"
+  },
+  {
+   "res": "fir",
+   "name": "FPGA shared FIR (~10 clocks per output: ~6.7 M outputs/s for all DDCs)",
+   "used": 1.04,
+   "max": 6.67,
+   "unit": "M outputs/s",
+   "pct": 15.7
+  },
+  {
+   "res": "eth_tx",
+   "name": "Beagle Ethernet transmit (100 Mbit/s)",
+   "used": 0.92,
+   "max": 100,
+   "unit": "Mbit/s (max of 5 s)",
+   "pct": 0.9
+  },
+  {
+   "res": "narrow",
+   "name": "FPGA narrow DDCs (only DDCs 0-3 decimate past R 256)",
+   "used": 0,
+   "max": 4,
+   "unit": "DDCs",
+   "pct": 0
+  }
+ ],
+ "cpu_breakdown": {
+  "kbridge: stream drain, decode of web groups, host forwarding, GPS": 47.59,
+  "kweb demodulator: USB": 8.65,
+  "kweb sources: my receiver (420.2 kHz)": 8.64,
+  "kweb sources: my receiver (306.7 kHz)": 6.43,
+  "kweb users: networking, waterfall rows, status": 3.38
+ },
+ "limit_line": "PRU lanes link (3 header pins sampled by the PRUs; kbridge budget lane_max)"
+}

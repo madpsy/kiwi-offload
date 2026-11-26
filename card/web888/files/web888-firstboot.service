@@ -1,0 +1,11 @@
+[Unit]
+Description=First start: grow the root partition, install kiwi-offload
+After=network.target chrony.service ssh.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/web888-firstboot install
+StandardOutput=append:/var/log/web888-firstboot.log
+StandardError=inherit
+TimeoutStartSec=600
+[Install]
+WantedBy=multi-user.target

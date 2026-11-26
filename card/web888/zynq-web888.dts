@@ -1,0 +1,96 @@
+// SPDX-License-Identifier: GPL-2.0+
+/* The Web-888 (Zynq XC7Z010, 512 MB, gigabit Ethernet), for Linux and U-Boot */
+/dts-v1/;
+#include "zynq-7000.dtsi"
+#include <dt-bindings/gpio/gpio.h>
+
+/ {
+	model = "Web-888";
+	compatible = "rx888,web-888", "xlnx,zynq-7000";
+
+	aliases {
+		ethernet0 = &gem0;
+		i2c0 = &i2c0;
+		mmc0 = &sdhci0;
+		serial0 = &uart0;
+		serial1 = &uart1;
+	};
+
+	chosen {
+		stdout-path = "serial0:115200n8";
+	};
+
+	memory@0 {
+		device_type = "memory";
+		reg = <0x0 0x20000000>;
+	};
+
+	usb_phy0: phy0 {
+		#phy-cells = <0>;
+		compatible = "usb-nop-xceiv";
+		/* no reset-gpios (MIO 48, see &gpio0): this driver would hold the Ethernet PHY in reset until USB starts */
+	};
+};
+
+&clkc {
+	ps-clk-frequency = <33333333>;
+};
+
+&gem0 {					/* its address: U-Boot reads it from the EEPROM and fills it in */
+	status = "okay";
+	phy-mode = "rgmii-id";
+	phy-handle = <&ethernet_phy>;
+
+	ethernet_phy: ethernet-phy@1 {		/* RTL8211E */
+		reg = <1>;
+	};
+};
+
+&gpio0 {
+	/* The reset of both PHYs, Ethernet and USB, never pulled again after ps7_init's pulse. Holding a line also keeps the
+	 * GPIO controller's clock on: kbridge uses its registers directly, and they read 0 without it */
+	phy-reset-hog {
+		gpio-hog;
+		gpios = <48 GPIO_ACTIVE_HIGH>;
+		output-high;
+		line-name = "phy-reset";
+	};
+};
+
+&i2c0 {						/* the clock chip (Si5351A, 0x60: kbridge's) and the EEPROM */
+	status = "okay";
+	clock-frequency = <400000>;
+
+	eeprom: eeprom@50 {
+		compatible = "atmel,24c64";
+		reg = <0x50>;
+		pagesize = <32>;
+		read-only;
+	};
+};
+
+&sdhci0 {					/* the card it starts from; the slot has no card-detect signal */
+	status = "okay";
+	non-removable;
+	disable-wp;
+};
+
+&uart0 {					/* the console */
+	status = "okay";
+};
+
+&uart1 {					/* the GPS module */
+	status = "okay";
+};
+
+&usb0 {
+	status = "okay";
+	dr_mode = "host";
+	usb-phy = <&usb_phy0>;
+};
+
+&watchdog0 {
+	status = "okay";
+	timeout-sec = <30>;
+	reset-on-timeout;			/* (without it: only an interrupt) */
+};

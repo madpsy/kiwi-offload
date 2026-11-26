@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: GPL-2.0+
+/* Linux gets the Ethernet address from here, not from the EEPROM: without a readable one it would wait for it for ever.
+ * U-Boot makes one up instead. */
+&eeprom {
+	#address-cells = <1>;
+	#size-cells = <1>;
+
+	macaddr: macaddr@10 {
+		reg = <0x10 0x6>;
+	};
+};
+
+&gem0 {
+	nvmem-cells = <&macaddr>;
+	nvmem-cell-names = "mac-address";
+};
+
+&sdhci0 {
+	u-boot,dm-pre-reloc;
+};
+
+&uart0 {
+	u-boot,dm-pre-reloc;
+};

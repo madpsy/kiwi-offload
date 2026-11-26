@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=kdiversity
+GenericName=Two-receiver diversity
+Comment=Two KiwiSDRs or UberSDRs as one: null, peak and diversity decoding
+Exec=kdiversity
+Icon=kdiversity
+Terminal=false
+Categories=AudioVideo;Audio;HamRadio;Network;
+Keywords=SDR;KiwiSDR;UberSDR;radio;ham;diversity;FT8;
+StartupWMClass=kdiversity

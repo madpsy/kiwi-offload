@@ -1,0 +1,35 @@
+{
+ "per_host": {
+  "none": {
+   "label": "no host",
+   "idle": null,
+   "a": 6.92,
+   "per_listener": 0.3,
+   "from": "quick.none.band40.usb-adpcm"
+  }
+ },
+ "per_profile": {
+  "usb/adpcm": {
+   "measured": -0.65,
+   "kweb_model": 4.2
+  },
+  "usb/opus": {
+   "measured": -0.16,
+   "kweb_model": 6.5
+  },
+  "am/adpcm": {
+   "measured": -0.4,
+   "kweb_model": 3.35
+  },
+  "nfm/adpcm": {
+   "measured": -0.53,
+   "kweb_model": 4.05
+  },
+  "sas/opus_hq": {
+   "measured": 0.35,
+   "kweb_model": 9.7
+  }
+ },
+ "sources": {},
+ "baseline_idle": null
+}

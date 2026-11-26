@@ -1,0 +1,2 @@
+id,suite,kind,host,pattern,profile,requested,admitted,ramp_admitted,cpu_mean,cpu_p95,kweb_pct,kbridge_pct,spi_plan,lanes_plan,spi_meas,lanes_meas,ddcs,audio_missing_pct,audio_skipped_pct,audio_age_ms,fpga_drops,host_lost,gps_search,limit_resource,limit
+ramps.none.band40.sas-opus_hq,ramps,ramp,none,band40,sas/opus_hq,,,23,29.9,31.55,85.46,9.5,8.89,0,8.94,0,1,0.2,0,123.01,0,,0,cpu,Beagle CPU (one 1 GHz Cortex-A8 core) - kweb demodulator: SAS [kweb CPU guard (refused before overloading)]

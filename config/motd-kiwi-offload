@@ -1,0 +1,32 @@
+#!/bin/sh
+# kiwi-offload's part of the login message (tools/install.sh: /etc/update-motd.d/50-kiwi-offload; pam_motd runs it as
+# root at each login). It shows the admin password, so its copy in /run gets the settings file's group and no other reader
+D=@DIR@; C=$D/kiwi-offload.conf
+f=$(readlink /proc/$$/fd/1); case $f in /run/motd.dynamic*) chgrp "$(stat -c %G "$C")" "$f" && chmod 640 "$f" || exit 0 ;; esac
+key() { sed -n '/^\[kweb\]/,/^\[/{s/^[[:space:]]*'"$1"'[[:space:]]*=[[:space:]]*\([^;#]*\).*/\1/p}' "$C" 2>/dev/null | sed 's/[[:space:]]*$//' | head -1; }
+port=$(key port); port=${port:-8073}; pw=$(key admin_password)
+ip=$(hostname -I 2>/dev/null | tr ' ' '\n' | awk '/^169\.254\./ { l = l ? l : $0; next } NF && !a { a = $0 } END { print a ? a : l }'); url=http://${ip:-$(hostname)}:$port
+name=; systemctl is-active --quiet avahi-daemon 2>/dev/null && name="   (or http://$(hostname).local:$port/)"
+if pgrep -x kbridge >/dev/null && pgrep -x kweb >/dev/null; then st=running; else st="NOT RUNNING: see the logs"; fi
+mode=; [ -e "$D/kiwi-offload-web888.bit" ] && mode=" Change the mode      kiwi-offload mode   (the whole band, or 14 receivers)
+"
+cat <<M
+
+ ---- kiwi-offload $(cat "$D/VERSION" 2>/dev/null) on this @BOARD@: $st ----
+
+ Web SDR              $url/$name
+ Admin page           $url/admin.html
+ Its password         ${pw:-none set: the admin page is off (admin_password in the settings file)}
+
+ Settings file        $C
+   change it          nano $C
+   then               sudo $D/kiwi-offload.sh restart
+   (the admin page changes most of them too)
+
+ Status and health    kiwi-offload        (who is connected, GPS, losses)
+ GPS satellites       kiwi-offload gps
+$mode Logs                 tail /run/kiwi-offload/kwb.log /run/kiwi-offload/kweb.log
+ Update               curl -fsSL https://github.com/madpsy/kiwi-offload/releases/download/latest/setup.sh | sudo bash
+ Help                 https://github.com/madpsy/kiwi-offload
+
+M

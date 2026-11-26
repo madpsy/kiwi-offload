@@ -1,0 +1,9 @@
+[Unit]
+Description=SSH host keys, and the keys from the card's boot partition
+RequiresMountsFor=/boot/firmware /home
+Before=ssh.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/web888-firstboot key
+[Install]
+WantedBy=multi-user.target
