@@ -1,0 +1,12 @@
+[package]
+name = "ko-dsp"
+description = "kweb's DSP (kweb/src/dsp.hpp: demodulators, filters, AGC, NB/ANF/NR, squelch) for playing I/Q recordings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "build.rs"
+
+[dependencies]
+
+[build-dependencies]
+cc = "1"

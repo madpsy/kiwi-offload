@@ -1,0 +1,7 @@
+id,suite,kind,host,pattern,profile,requested,admitted,ramp_admitted,cpu_mean,cpu_p95,kweb_pct,kbridge_pct,spi_plan,lanes_plan,spi_meas,lanes_meas,ddcs,audio_missing_pct,audio_skipped_pct,audio_age_ms,fpga_drops,host_lost,gps_search,limit_resource,limit
+quick.none.band40.modes,quick,sweep,none,band40,usb/adpcm,4,0,,9.88,11,26.25,11.25,8.89,0,8.94,0,1,0.04,0,84.68,0,,0,none,no limit hit (nearest: FPGA FIFOs / DDR rings (drained by the PRUs; whole groups dropped): 30.5 %)
+quick.none.band40.usb-adpcm,quick,ramp,none,band40,usb/adpcm,,,64,24.3,26.1,77.75,12.19,8.89,0,8.93,0,1,0.61,0,121.79,0,,0,unknown,unclassified: ramp ended at 64 listeners
+quick.none.band40.usb-adpcm.guardoff,quick,ramp,none,band40,usb/adpcm,,,64,30.9,35.55,80.32,38.66,8.89,0,8.94,0,1,0.46,0,118.69,0,,0.8,unknown,unclassified: ramp ended at 64 listeners
+quick.none.free.freewidths,quick,sweep,none,free,usb/adpcm,8,7,,9.88,12.65,18.75,12.62,9.15,0,9.19,0,1,0.48,0,102.69,0,,0.2,unknown,unclassified: not a width preset
+quick.none.own.usb-adpcm,quick,ramp,none,own,usb/adpcm,,,12,15,16.55,36.49,23.1,40.9,0,41.32,0,12,0.2,0,84.38,0,,0,pool,configuration: [pool] DDC split
+quick.none.own.usb-adpcm.own417k,quick,ramp,none,own,usb/adpcm,,,4,19.7,21,27.1,47.59,50.56,0,50.46,0,4,0.52,0,95.77,0,,0.8,lanes,PRU lanes link (3 header pins sampled by the PRUs; kbridge budget lane_max)

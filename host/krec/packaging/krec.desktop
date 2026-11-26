@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=krec
+GenericName=KiwiSDR band recorder
+Comment=Record amateur bands from a kiwi-offload KiwiSDR, and listen live or later
+Exec=krec
+Icon=krec
+Terminal=false
+Categories=AudioVideo;Audio;HamRadio;Network;
+Keywords=SDR;KiwiSDR;radio;ham;recorder;IQ;
+StartupWMClass=krec

@@ -1,0 +1,1034 @@
+{
+ "id": "quick.none.free.freewidths",
+ "suite": "quick",
+ "kind": "sweep",
+ "spec": {
+  "suite": "quick",
+  "kind": "sweep",
+  "host": "none",
+  "pattern": "free",
+  "profile": "usb/adpcm",
+  "steps": [
+   {
+    "label": "join",
+    "users": 8
+   },
+   {
+    "label": "free 104.2 kHz",
+    "R": 256
+   },
+   {
+    "label": "free 208.3 kHz",
+    "R": 128
+   },
+   {
+    "label": "free 416.7 kHz",
+    "R": 64
+   }
+  ],
+  "id": "quick.none.free.freewidths",
+  "R": 511,
+  "tag": "freewidths"
+ },
+ "started": "2026-12-01T15:39:10.815Z",
+ "host_setup": "no host",
+ "config": {
+  "host": {
+   "slices": null
+  },
+  "pool": {
+   "host_ddcs": 13,
+   "web_ddcs": 13
+  },
+  "kweb": {
+   "max_users": 64,
+   "vfo_per_user": 4,
+   "vfo_max": 64,
+   "max_sources": 3,
+   "own_max": 8,
+   "own_width": 104,
+   "linger": 0,
+   "free_window": "on",
+   "free_centre": 14175,
+   "free_width": 208,
+   "max_width": 417,
+   "show_host_slices": "on",
+   "default_source": "40m",
+   "cpu_reserve": 15,
+   "sharp_ssb_filters": "on",
+   "zoom_waterfall": "on",
+   "zoom_snapshots": "on",
+   "password": "(bench)"
+  },
+  "windows": [
+   {
+    "name": "40m",
+    "centre": 7100,
+    "width": 200
+   },
+   {
+    "name": "30m",
+    "centre": 10125,
+    "width": 50
+   },
+   {
+    "name": "20m",
+    "centre": 14175,
+    "width": 350
+   },
+   {
+    "name": "17m",
+    "centre": 18118,
+    "width": 104
+   },
+   {
+    "name": "15m",
+    "centre": 21225,
+    "width": 450
+   },
+   {
+    "name": "12m",
+    "centre": 24940,
+    "width": 104
+   },
+   {
+    "name": "10m",
+    "centre": 28250,
+    "width": 500
+   }
+  ]
+ },
+ "host_grants": {
+  "requested": 0
+ },
+ "admin": {
+  "seconds": 8,
+  "cpu_busy": {
+   "mean": 9.88,
+   "min": 8,
+   "p50": 9,
+   "p95": 12.65,
+   "max": 13,
+   "n": 8
+  },
+  "cpu_free": {
+   "mean": 67.72,
+   "min": 67.6,
+   "p50": 67.75,
+   "p95": 67.8,
+   "max": 67.8,
+   "n": 8
+  },
+  "guard": true,
+  "reserve": 15,
+  "spi_meas": {
+   "mean": 9.19,
+   "min": 9.18,
+   "p50": 9.19,
+   "p95": 9.2,
+   "max": 9.2,
+   "n": 8
+  },
+  "lanes_meas": {
+   "mean": 0,
+   "min": 0,
+   "p50": 0,
+   "p95": 0,
+   "max": 0,
+   "n": 8
+  },
+  "spi_plan": {
+   "mean": 9.15,
+   "min": 9.15,
+   "p50": 9.15,
+   "p95": 9.15,
+   "max": 9.15,
+   "n": 8
+  },
+  "lanes_plan": {
+   "mean": 0,
+   "min": 0,
+   "p50": 0,
+   "p95": 0,
+   "max": 0,
+   "n": 8
+  },
+  "spi_max": 52,
+  "lanes_max": 0,
+  "ddcs": {
+   "host": 0,
+   "web": 1,
+   "own": 0,
+   "total": 1
+  },
+  "ddcs_max": 1,
+  "ddc_list": [
+   {
+    "ddc": 0,
+    "who": "web",
+    "name": "free window",
+    "khz": 208.33,
+    "lane": "spi",
+    "R": 240,
+    "bits": 12,
+    "mbps": 6.35,
+    "users": 8
+   }
+  ],
+  "web_users": 9,
+  "external_users": 0,
+  "host_slices": 0,
+  "windows": [
+   {
+    "name": "free window",
+    "state": "active",
+    "users": 8,
+    "width": 208.33,
+    "on": "DDC 0",
+    "cost": 6.7
+   }
+  ],
+  "gps": {
+   "fix": "tracking",
+   "fixes": 0,
+   "used": 0
+  },
+  "samples": 8,
+  "snap": {
+   "fps": {
+    "mean": 0,
+    "min": 0,
+    "p50": 0,
+    "p95": 0,
+    "max": 0,
+    "n": 8
+   },
+   "views": {
+    "mean": 0,
+    "min": 0,
+    "p50": 0,
+    "p95": 0,
+    "max": 0,
+    "n": 8
+   },
+   "users": 0,
+   "ddc": -1,
+   "ask_fps": 10
+  },
+  "procs": {
+   "kweb": 18.75,
+   "kbridge": 12.62,
+   "avahi-daemon": 1,
+   "spi0": 1,
+   "rcu_sched": 0.25
+  },
+  "cpu_split": {
+   "us": 5.8,
+   "ni": 0.4,
+   "sy": 1.9,
+   "id": 90.6,
+   "wa": 0,
+   "hi": 0,
+   "si": 1.4,
+   "st": 0
+  },
+  "hist": {
+   "points": 1,
+   "step": 5,
+   "cpu": 9.87,
+   "cpu_max": 13.35,
+   "load": 0.83,
+   "drops_spi": 0,
+   "drops_lanes": 0,
+   "fifo_spi_max": 30.82,
+   "fifo_lanes_max": 0,
+   "net_rx": 0.09,
+   "net_tx": 1.7,
+   "net_tx_max": 1.74,
+   "gps_acq": 0.2,
+   "ecpu_acq": 5.7,
+   "ecpu_other": 13.64,
+   "events": []
+  }
+ },
+ "host_window": null,
+ "users": [
+  {
+   "id": 2,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 406,
+     "fps": 50.01,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 100,
+     "kbps": 107.22,
+     "age_ms": {
+      "mean": 103.79,
+      "min": 82.83,
+      "p50": 101.56,
+      "p95": 125.72,
+      "max": 138.95,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.85,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 107.22,
+    "status_json": 20.64
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 3,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 406,
+     "fps": 50.01,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.22,
+     "age_ms": {
+      "mean": 93.46,
+      "min": 88.39,
+      "p50": 88.93,
+      "p95": 129.86,
+      "max": 144.64,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.74,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 107.22,
+    "status_json": 20.54
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 4,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 404,
+     "fps": 49.76,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.48,
+     "muted_pct": 0,
+     "kbps": 106.69,
+     "age_ms": {
+      "mean": 105.97,
+      "min": 69.82,
+      "p50": 111.07,
+      "p95": 117.39,
+      "max": 134.6,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.21,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 106.69,
+    "status_json": 20.54
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 5,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 406,
+     "fps": 50.01,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.22,
+     "age_ms": {
+      "mean": 100.46,
+      "min": 92.75,
+      "p50": 95.32,
+      "p95": 135.31,
+      "max": 137.17,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.74,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 107.22,
+    "status_json": 20.54
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 6,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 406,
+     "fps": 50.01,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.21,
+     "age_ms": {
+      "mean": 105.33,
+      "min": 64,
+      "p50": 106.84,
+      "p95": 107.9,
+      "max": 123.2,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.73,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 107.21,
+    "status_json": 20.54
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 7,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 406,
+     "fps": 50.01,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.21,
+     "age_ms": {
+      "mean": 101,
+      "min": 74.63,
+      "p50": 115.46,
+      "p95": 119.08,
+      "max": 137.88,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.73,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 107.21,
+    "status_json": 20.54
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 8,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 406,
+     "fps": 50.01,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.21,
+     "age_ms": {
+      "mean": 109.32,
+      "min": 69.23,
+      "p50": 110.3,
+      "p95": 115.01,
+      "max": 131.88,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.73,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 107.21,
+    "status_json": 20.54
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 9,
+   "src": -1,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 405,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.24,
+     "muted_pct": 0,
+     "kbps": 106.95,
+     "age_ms": {
+      "mean": 99.2,
+      "min": 77.35,
+      "p50": 92.07,
+      "p95": 122.08,
+      "max": 138.83,
+      "n": 101
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 184.46,
+   "kbps_by": {
+    "wide_waterfall": 56.98,
+    "narrow_waterfall": 0,
+    "audio": 106.95,
+    "status_json": 20.54
+   },
+   "full_rows": {
+    "wide": 5,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  }
+ ],
+ "quality": {
+  "listeners": 8,
+  "vfos": 8,
+  "worst_short_pct": 0.48,
+  "worst_loss_pct": 0,
+  "mean_fps": 49.96,
+  "parked_vfos": 1,
+  "audio_age_ms_p50": 102.69,
+  "audio_age_ms_p95": 135.31,
+  "rows_wide_ps": 9.98,
+  "rows_narrow_ps": 0,
+  "kbps_per_listener": 184.65,
+  "degraded": false
+ },
+ "last": {
+  "windows": [
+   {
+    "name": "free window",
+    "width": 208.33329999999998
+   }
+  ],
+  "hostTaps": [],
+  "vfos": [
+   {
+    "f": 7100000,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 14192213,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 14136510,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 14226640,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 14170936,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 14115233,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 14205363,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 14149660,
+    "mode": "usb",
+    "codec": "adpcm"
+   }
+  ],
+  "users": 9
+ },
+ "sweep": [
+  {
+   "label": "join",
+   "users": 8,
+   "admitted": 7,
+   "failures": [
+    {
+     "user": 0,
+     "what": "width",
+     "reason": "not a width preset",
+     "class": "other"
+    }
+   ],
+   "cpu": {
+    "mean": 13.38,
+    "min": 12,
+    "p50": 13.5,
+    "p95": 14,
+    "max": 14,
+    "n": 8
+   },
+   "procs": {
+    "kbridge": 39,
+    "kweb": 14.87
+   },
+   "spi": 9.15,
+   "lanes": 0,
+   "ddcs": [
+    {
+     "khz": 208.33,
+     "R": 240
+    }
+   ],
+   "quality": {
+    "listeners": 8,
+    "vfos": 8,
+    "worst_short_pct": 0.25,
+    "worst_loss_pct": 0,
+    "mean_fps": 49.97,
+    "parked_vfos": 1,
+    "audio_age_ms_p50": 97.16,
+    "audio_age_ms_p95": 132.38,
+    "rows_wide_ps": 9.98,
+    "rows_narrow_ps": 0,
+    "kbps_per_listener": 184.2,
+    "degraded": false
+   }
+  },
+  {
+   "label": "free 104.2 kHz",
+   "users": 8,
+   "admitted": 7,
+   "failures": [
+    {
+     "user": 0,
+     "what": "width",
+     "reason": "not a width preset",
+     "class": "other"
+    }
+   ],
+   "cpu": {
+    "mean": 10,
+    "min": 7,
+    "p50": 11,
+    "p95": 11,
+    "max": 11,
+    "n": 8
+   },
+   "procs": {
+    "kweb": 19.12,
+    "kbridge": 12.75,
+    "spi0": 1.12,
+    "rcu_sched": 0.25,
+    "ksoftirqd/0": 0.12
+   },
+   "spi": 9.15,
+   "lanes": 0,
+   "ddcs": [
+    {
+     "khz": 208.33,
+     "R": 240
+    }
+   ],
+   "quality": {
+    "listeners": 8,
+    "vfos": 8,
+    "worst_short_pct": 0.02,
+    "worst_loss_pct": 0,
+    "mean_fps": 50.16,
+    "parked_vfos": 1,
+    "audio_age_ms_p50": 93.64,
+    "audio_age_ms_p95": 136.15,
+    "rows_wide_ps": 10.02,
+    "rows_narrow_ps": 0,
+    "kbps_per_listener": 183.1,
+    "degraded": false
+   }
+  },
+  {
+   "label": "free 208.3 kHz",
+   "users": 8,
+   "admitted": 7,
+   "failures": [
+    {
+     "user": 0,
+     "what": "width",
+     "reason": "not a width preset",
+     "class": "other"
+    }
+   ],
+   "cpu": {
+    "mean": 12.38,
+    "min": 6,
+    "p50": 12.5,
+    "p95": 16.65,
+    "max": 17,
+    "n": 8
+   },
+   "procs": {
+    "kbridge": 26.12,
+    "kweb": 17.62,
+    "spi0": 1,
+    "rcu_sched": 0.25
+   },
+   "spi": 9.15,
+   "lanes": 0,
+   "ddcs": [
+    {
+     "khz": 208.33,
+     "R": 240
+    }
+   ],
+   "quality": {
+    "listeners": 8,
+    "vfos": 8,
+    "worst_short_pct": 0.25,
+    "worst_loss_pct": 0,
+    "mean_fps": 50,
+    "parked_vfos": 1,
+    "audio_age_ms_p50": 92,
+    "audio_age_ms_p95": 134.63,
+    "rows_wide_ps": 9.97,
+    "rows_narrow_ps": 0,
+    "kbps_per_listener": 182.93,
+    "degraded": false
+   }
+  },
+  {
+   "label": "free 416.7 kHz",
+   "users": 8,
+   "admitted": 7,
+   "failures": [
+    {
+     "user": 0,
+     "what": "width",
+     "reason": "not a width preset",
+     "class": "other"
+    }
+   ],
+   "cpu": {
+    "mean": 9.88,
+    "min": 8,
+    "p50": 9,
+    "p95": 12.65,
+    "max": 13,
+    "n": 8
+   },
+   "procs": {
+    "kweb": 18.75,
+    "kbridge": 12.62,
+    "avahi-daemon": 1,
+    "spi0": 1,
+    "rcu_sched": 0.25
+   },
+   "spi": 9.15,
+   "lanes": 0,
+   "ddcs": [
+    {
+     "khz": 208.33,
+     "R": 240
+    }
+   ],
+   "quality": {
+    "listeners": 8,
+    "vfos": 8,
+    "worst_short_pct": 0.48,
+    "worst_loss_pct": 0,
+    "mean_fps": 49.96,
+    "parked_vfos": 1,
+    "audio_age_ms_p50": 102.69,
+    "audio_age_ms_p95": 135.31,
+    "rows_wide_ps": 9.98,
+    "rows_narrow_ps": 0,
+    "kbps_per_listener": 184.65,
+    "degraded": false
+   }
+  }
+ ],
+ "failures": [
+  {
+   "user": 0,
+   "what": "width",
+   "reason": "not a width preset",
+   "class": "other"
+  },
+  {
+   "user": 0,
+   "what": "width",
+   "reason": "not a width preset",
+   "class": "other"
+  },
+  {
+   "user": 0,
+   "what": "width",
+   "reason": "not a width preset",
+   "class": "other"
+  },
+  {
+   "user": 0,
+   "what": "width",
+   "reason": "not a width preset",
+   "class": "other"
+  }
+ ],
+ "setup": {
+  "requested": 8,
+  "admitted": 7,
+  "failures": [
+   {
+    "user": 0,
+    "what": "width",
+    "reason": "not a width preset",
+    "class": "other"
+   },
+   {
+    "user": 0,
+    "what": "width",
+    "reason": "not a width preset",
+    "class": "other"
+   },
+   {
+    "user": 0,
+    "what": "width",
+    "reason": "not a width preset",
+    "class": "other"
+   },
+   {
+    "user": 0,
+    "what": "width",
+    "reason": "not a width preset",
+    "class": "other"
+   }
+  ]
+ },
+ "limit": {
+  "hit": true,
+  "kind": "refused",
+  "resource": "unknown",
+  "name": "unclassified: not a width preset",
+  "detail": "not a width preset",
+  "via": null,
+  "cap": null,
+  "also": []
+ },
+ "evidence": [
+  {
+   "kind": "refused",
+   "what": "width",
+   "res": null,
+   "detail": "not a width preset"
+  },
+  {
+   "kind": "refused",
+   "what": "width",
+   "res": null,
+   "detail": "not a width preset"
+  },
+  {
+   "kind": "refused",
+   "what": "width",
+   "res": null,
+   "detail": "not a width preset"
+  },
+  {
+   "kind": "refused",
+   "what": "width",
+   "res": null,
+   "detail": "not a width preset"
+  }
+ ],
+ "utilisation": [
+  {
+   "res": "fifo",
+   "name": "FPGA FIFOs / DDR rings (drained by the PRUs; whole groups dropped)",
+   "used": 30.82,
+   "max": 100,
+   "unit": "% full (max)",
+   "pct": 30.8,
+   "note": "groups dropped: SPI 0, lanes 0"
+  },
+  {
+   "res": "spi",
+   "name": "SPI link (McSPI at 48 MHz; kbridge budget spi_max)",
+   "used": 9.19,
+   "max": 52,
+   "unit": "Mbit/s",
+   "pct": 17.7,
+   "note": "planned 9.15, measured 9.19"
+  },
+  {
+   "res": "cpu",
+   "name": "Beagle CPU (one 1 GHz Cortex-A8 core)",
+   "used": 12.65,
+   "max": 100,
+   "unit": "% (p95 of 1 s)",
+   "pct": 12.7,
+   "note": "the CPU guard admits up to 85 %"
+  },
+  {
+   "res": "total",
+   "name": "Ethernet (100 Mbit/s; kbridge budget 87 Mbit/s for both links)",
+   "used": 9.15,
+   "max": 87,
+   "unit": "Mbit/s",
+   "pct": 10.5
+  },
+  {
+   "res": "ddcs",
+   "name": "FPGA DDCs (13: the XC7A35T is ~97 % full)",
+   "used": 1,
+   "max": 13,
+   "unit": "DDCs",
+   "pct": 7.7,
+   "note": "0:web"
+  },
+  {
+   "res": "fir",
+   "name": "FPGA shared FIR (~10 clocks per output: ~6.7 M outputs/s for all DDCs)",
+   "used": 0.14,
+   "max": 6.67,
+   "unit": "M outputs/s",
+   "pct": 2.1
+  },
+  {
+   "res": "eth_tx",
+   "name": "Beagle Ethernet transmit (100 Mbit/s)",
+   "used": 1.74,
+   "max": 100,
+   "unit": "Mbit/s (max of 5 s)",
+   "pct": 1.7
+  },
+  {
+   "res": "narrow",
+   "name": "FPGA narrow DDCs (only DDCs 0-3 decimate past R 256)",
+   "used": 0,
+   "max": 4,
+   "unit": "DDCs",
+   "pct": 0
+  }
+ ],
+ "cpu_breakdown": {
+  "kbridge: stream drain, decode of web groups, host forwarding, GPS": 12.62,
+  "kweb demodulator: USB": 11.63,
+  "kweb users: networking, waterfall rows, status": 4.09,
+  "kweb sources: free window (208.3 kHz)": 3.04
+ },
+ "limit_line": "unclassified: not a width preset"
+}

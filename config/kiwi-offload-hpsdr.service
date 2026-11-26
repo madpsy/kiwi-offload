@@ -1,0 +1,45 @@
+# kiwi-offload-hpsdr.service: the HPSDR bridge (host/hpsdr) on a FlyDog's Raspberry Pi, serving openHPSDR clients on
+# the LAN from this board's own kbridge (127.0.0.1). tools/install.sh installs it on a FlyDog only (a KiwiSDR's Beagle
+# has no CPU to spare for it) and does NOT enable or start it:
+#   sudo systemctl enable --now kiwi-offload-hpsdr        (and disable --now to turn it off again)
+# It is kbridge's host client while it runs (one at a time: stop other host programs) and by default deletes the
+# standing [host] slices when it connects. Options: HPSDR_OPTS in /etc/default/kiwi-offload-hpsdr (see
+# host/hpsdr/README.md), then systemctl restart kiwi-offload-hpsdr. It reconnects by itself when kbridge restarts.
+[Unit]
+Description=kiwi-offload HPSDR bridge (openHPSDR receivers from this board's kbridge)
+After=kiwi-offload-kbridge.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nobody
+Group=nogroup
+EnvironmentFile=-/etc/default/kiwi-offload-hpsdr
+ExecStart=/usr/local/bin/kiwi-hpsdr-bridge --kiwi 127.0.0.1 $HPSDR_OPTS
+Restart=on-failure
+RestartSec=5s
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictRealtime=true
+RestrictNamespaces=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+# HPSDR protocols 1 and 2 use UDP ports 1024-1044
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+LimitNOFILE=65536
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=kiwi-hpsdr-bridge
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,152 @@
+# On every push to main: run the host-side tests, build the release for the Kiwi's Beagle and the FlyDog's Pi (kbridge,
+# kweb: static ARMv7; PRU firmware; web page and decoders; the FPGA images from firmware/; eCPU code; kodma's source,
+# built on the Beagle by install.sh; the HPSDR bridge for the FlyDog's Pi, static armhf) and
+# the PC programs (the HPSDR bridge and kradio: amd64, arm64, armhf), then move the tag `latest` to the commit and replace
+# the assets of the GitHub release
+# `latest`. tools/setup.sh (also attached) installs that release on a Kiwi.
+name: release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-latest
+  cancel-in-progress: true
+
+jobs:
+  beagle:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q build-essential curl xz-utils gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
+      - name: Cache the GNU PRU toolchain and libopus
+        uses: actions/cache@v6
+        with:
+          path: |
+            vendor/gnupru
+            build/arm/opus-fixed
+          key: beagle-deps-${{ hashFiles('build.sh', 'tools/build_opus.sh') }}
+      - name: Tests
+        run: ./build.sh test
+      - name: Build
+        run: |
+          ./build.sh beagle
+          mkdir -p out
+          cp build/kiwi-offload-*.tar.gz out/kiwi-offload-beagle.tar.gz   # (one: a fresh checkout)
+          file build/arm/kbridge build/arm/kweb/kweb build/arm/kiwi-hpsdr-bridge_armhf build/pru/*.elf
+          tar -tzf out/kiwi-offload-beagle.tar.gz | grep -E 'firmware/|kiwi-hpsdr-bridge'
+      - uses: actions/upload-artifact@v7
+        with:
+          name: beagle
+          path: out/
+          if-no-files-found: error
+
+  hpsdr:
+    # the PC programs: the HPSDR bridge and kradio
+    # (in Ubuntu 22.04: they link glibc dynamically, so an older glibc runs on more PCs)
+    strategy:
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    container: ubuntu:22.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tools
+        run: apt-get update -q && DEBIAN_FRONTEND=noninteractive apt-get install -y -q build-essential
+      - name: Build
+        run: ./build.sh hpsdr && ./build.sh kradio
+      - uses: actions/upload-artifact@v7
+        with:
+          name: hpsdr-${{ matrix.runner }}
+          path: build/host/
+          if-no-files-found: error
+
+  pc-armhf:
+    # the PC programs for 32-bit ARM (armhf: 32-bit Raspberry Pi OS, e.g. a FlyDog's Pi), cross-compiled in Debian 11
+    # (glibc 2.31: they also run on Raspberry Pi OS bullseye)
+    runs-on: ubuntu-24.04
+    container: debian:11
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tools
+        run: |
+          # Debian 11 is end-of-life: its permanent home is archive.debian.org (deb.debian.org's copy is being retired and
+          # already lacks files its own index lists)
+          printf '%s\n' 'deb http://archive.debian.org/debian bullseye main' \
+                        'deb http://archive.debian.org/debian bullseye-updates main' \
+                        'deb http://archive.debian.org/debian-security bullseye-security main' > /etc/apt/sources.list
+          rm -f /etc/apt/sources.list.d/*
+          apt-get -o Acquire::Check-Valid-Until=false update -q
+          DEBIAN_FRONTEND=noninteractive apt-get install -y -q build-essential gcc-arm-linux-gnueabihf
+      - name: Build
+        run: |
+          export HOST_CC=arm-linux-gnueabihf-gcc HOST_ARCH=armhf
+          ./build.sh hpsdr && ./build.sh kradio
+          file build/host/* || true
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pc-armhf
+          path: build/host/
+          if-no-files-found: error
+
+  publish:
+    needs: [beagle, hpsdr, pc-armhf]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Assemble
+        run: |
+          cp tools/setup.sh dist/setup.sh
+          (cd dist && sha256sum -- * > SHA256SUMS && cat SHA256SUMS)
+      - name: Publish to the release `latest`
+        run: |
+          set -euo pipefail
+          ver=$(tar -xzOf dist/kiwi-offload-beagle.tar.gz --wildcards '*/VERSION')
+          date=$(git log -1 --format=%cs)
+          base="https://github.com/$GH_REPO/releases/download/latest"
+          cat > notes.md <<EOF
+          The newest build of main: commit $GITHUB_SHA ($date), version $ver. Replaced on every push.
+
+          **Install or update on the Kiwi's Beagle** (Debian 11) **or a FlyDog's Raspberry Pi** (Raspberry Pi OS 11, 32-bit; see the README first):
+
+              curl -fsSL $base/setup.sh | sudo bash
+
+          Add \`-s -- --dry-run\` after \`bash\` to see what it would do. setup.sh checks the tarball against SHA256SUMS and runs its \`tools/install.sh\`, which finds the board, builds the kodma kernel module on a Beagle for its running kernel, and on a FlyDog installs the HPSDR bridge as a service that is off until enabled (and asks for one reboot, for the SPI buffer size).
+
+          | File | What |
+          |---|---|
+          | \`kiwi-offload-beagle.tar.gz\` | the board release (KiwiSDR's Beagle and FlyDog's Pi): kbridge and kweb (static ARMv7), PRU firmware, web page and decoders, FPGA images, eCPU code, kodma source, the FlyDog's HPSDR bridge, installer |
+          | \`setup.sh\` | downloads, checks and installs the above on the Beagle or the FlyDog's Pi |
+          | \`kiwi-hpsdr-bridge_amd64\`, \`_arm64\`, \`_armhf\` (and \`kiwi-hpsdr-client_*\`) | the HPSDR bridge for a Linux PC or Pi (amd64/arm64: glibc 2.34+; armhf: 32-bit ARM, glibc 2.31+) |
+          | \`kradio_amd64\`, \`_arm64\`, \`_armhf\` (and \`kr_probe_*\`) | kradio: the Kiwi's slices as shared-memory I/Q streams for programs on a Linux PC or Pi, e.g. radiod's \`sharedmem\` front end (amd64/arm64: glibc 2.34+; armhf: glibc 2.31+) |
+          | \`SHA256SUMS\` | checksums |
+          EOF
+          git tag -f latest "$GITHUB_SHA"
+          git push -f origin refs/tags/latest
+          if gh release view latest >/dev/null 2>&1; then
+            gh release edit latest --title "kiwi-offload (latest build)" --notes-file notes.md --prerelease
+          else
+            gh release create latest --verify-tag --title "kiwi-offload (latest build)" --notes-file notes.md --prerelease --latest=false
+          fi
+          gh release upload latest --clobber dist/*
+          # assets of an earlier build that this one no longer has
+          for a in $(gh release view latest --json assets -q '.assets[].name'); do
+            [ -e "dist/$a" ] || gh release delete-asset latest "$a" -y
+          done

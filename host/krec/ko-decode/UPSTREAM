@@ -1,0 +1,3 @@
+# Where vendor/ and models/ came from (written by sync.sh: do not edit by hand)
+ubersdr_wsprd git@github.com:madpsy/ubersdr_wsprd.git c675951bf85f904764a91f44b2748508b2062aeb 2026-11-27
+ubersdr-skimmer git@github.com:madpsy/ubersdr-skimmer.git f1e223680bd023bb8c0d12c73e1045afb4184336 2026-11-28

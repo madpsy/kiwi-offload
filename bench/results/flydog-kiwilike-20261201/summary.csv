@@ -1,0 +1,5 @@
+id,suite,kind,host,pattern,profile,requested,admitted,ramp_admitted,cpu_mean,cpu_p95,kweb_pct,kbridge_pct,spi_plan,lanes_plan,spi_meas,lanes_meas,ddcs,audio_missing_pct,audio_skipped_pct,audio_age_ms,fpga_drops,host_lost,gps_search,limit_resource,limit
+kiwilike.none.ownrand.usb-adpcm.u9.zoomaway,kiwilike,fixed,none,ownrand,usb/adpcm,9,9,,14.17,16,27.6,29.43,24.05,0,28.39,0,9,0.08,0,91.66,0,,0,none,no limit hit (nearest: FPGA narrow DDCs (only DDCs 0-3 decimate past R 256): 100 %)
+kiwilike.none.ownrand.usb-adpcm.u9.zoomhalf,kiwilike,fixed,none,ownrand,usb/adpcm,9,9,,13.2,15.55,28,25.83,24.05,0,26.98,0,9,0.07,0,90.82,0,,0,none,no limit hit (nearest: FPGA narrow DDCs (only DDCs 0-3 decimate past R 256): 100 %)
+kiwilike.none.ownrand.usb-adpcm.u9.zoomown,kiwilike,fixed,none,ownrand,usb/adpcm,9,9,,11.9,14,27.89,17.86,24.05,0,24.22,0,9,0.2,0,89.72,0,,0.12,none,no limit hit (nearest: FPGA narrow DDCs (only DDCs 0-3 decimate past R 256): 100 %)
+kiwilike.none.ownrand.usb-adpcm.zoomhalf.max,kiwilike,ramp,none,ownrand,usb/adpcm,,,12,18.2,20.55,36.29,32.59,33,0,37.15,0,12,0.17,0,82.82,0,,0,pool,configuration: [pool] DDC split

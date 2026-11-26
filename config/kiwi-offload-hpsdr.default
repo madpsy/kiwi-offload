@@ -1,0 +1,12 @@
+# /etc/default/kiwi-offload-hpsdr: options for kiwi-offload-hpsdr.service, the HPSDR bridge on this FlyDog (it always
+# gets --kiwi 127.0.0.1: this board's kbridge). tools/install.sh writes this file once and never replaces it.
+# After a change: sudo systemctl restart kiwi-offload-hpsdr. Options (host/hpsdr/README.md):
+#   --bits N         mantissa bits per sample, 8/10/12/14/16 (default 12)
+#   --gain N         DDC output gain step 0..8 (default: kbridge's)
+#   --keep-slices    leave kbridge's standing [host] slices alone (default: deleted when the bridge connects)
+#   --receivers N    receivers offered, 1..10 (default 10)
+#   --interface IF   the interface clients reach it on (default: the one with the default route)
+#   --device N       1 = Hermes, 6 = Hermes Lite (default 6)
+#   --no-wideband    no bandscope
+#   --debug          log every frequency request and slice change (journalctl -u kiwi-offload-hpsdr)
+HPSDR_OPTS=

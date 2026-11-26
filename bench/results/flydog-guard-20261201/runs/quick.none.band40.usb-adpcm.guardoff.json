@@ -1,0 +1,4163 @@
+{
+ "id": "quick.none.band40.usb-adpcm.guardoff",
+ "suite": "quick",
+ "kind": "ramp",
+ "spec": {
+  "suite": "quick",
+  "kind": "ramp",
+  "host": "none",
+  "pattern": "band40",
+  "profile": "usb/adpcm",
+  "id": "quick.none.band40.usb-adpcm.guardoff",
+  "quality": true,
+  "patch": {
+   "kweb": {
+    "cpu_reserve": 0
+   }
+  },
+  "tag": "guardoff"
+ },
+ "started": "2026-12-01T15:26:58.129Z",
+ "host_setup": "no host",
+ "config": {
+  "host": {
+   "slices": null
+  },
+  "pool": {
+   "host_ddcs": 13,
+   "web_ddcs": 13
+  },
+  "kweb": {
+   "max_users": 64,
+   "vfo_per_user": 4,
+   "vfo_max": 64,
+   "max_sources": 3,
+   "own_max": 8,
+   "own_width": 104,
+   "linger": 0,
+   "free_window": "on",
+   "free_centre": 14175,
+   "free_width": 208,
+   "max_width": 417,
+   "show_host_slices": "on",
+   "default_source": "40m",
+   "cpu_reserve": 0,
+   "sharp_ssb_filters": "on",
+   "zoom_waterfall": "on",
+   "zoom_snapshots": "on"
+  },
+  "windows": [
+   {
+    "name": "40m",
+    "centre": 7100,
+    "width": 200
+   },
+   {
+    "name": "30m",
+    "centre": 10125,
+    "width": 50
+   },
+   {
+    "name": "20m",
+    "centre": 14175,
+    "width": 350
+   },
+   {
+    "name": "17m",
+    "centre": 18118,
+    "width": 104
+   },
+   {
+    "name": "15m",
+    "centre": 21225,
+    "width": 450
+   },
+   {
+    "name": "12m",
+    "centre": 24940,
+    "width": 104
+   },
+   {
+    "name": "10m",
+    "centre": 28250,
+    "width": 500
+   }
+  ]
+ },
+ "host_grants": {
+  "requested": 0
+ },
+ "admin": {
+  "seconds": 10.01,
+  "cpu_busy": {
+   "mean": 30.9,
+   "min": 23,
+   "p50": 33.5,
+   "p95": 35.55,
+   "max": 36,
+   "n": 10
+  },
+  "cpu_free": {
+   "mean": 29.32,
+   "min": 27.5,
+   "p50": 28.9,
+   "p95": 30.8,
+   "max": 30.8,
+   "n": 10
+  },
+  "guard": false,
+  "reserve": 0,
+  "spi_meas": {
+   "mean": 8.94,
+   "min": 8.92,
+   "p50": 8.94,
+   "p95": 8.96,
+   "max": 8.96,
+   "n": 10
+  },
+  "lanes_meas": {
+   "mean": 0,
+   "min": 0,
+   "p50": 0,
+   "p95": 0,
+   "max": 0,
+   "n": 10
+  },
+  "spi_plan": {
+   "mean": 8.89,
+   "min": 8.89,
+   "p50": 8.89,
+   "p95": 8.89,
+   "max": 8.89,
+   "n": 10
+  },
+  "lanes_plan": {
+   "mean": 0,
+   "min": 0,
+   "p50": 0,
+   "p95": 0,
+   "max": 0,
+   "n": 10
+  },
+  "spi_max": 52,
+  "lanes_max": 0,
+  "ddcs": {
+   "host": 0,
+   "web": 1,
+   "own": 0,
+   "total": 1
+  },
+  "ddcs_max": 1,
+  "ddc_list": [
+   {
+    "ddc": 0,
+    "who": "web",
+    "name": "40m",
+    "khz": 200,
+    "lane": "spi",
+    "R": 250,
+    "bits": 12,
+    "mbps": 6.1,
+    "users": 64
+   }
+  ],
+  "web_users": 65,
+  "external_users": 0,
+  "host_slices": 0,
+  "windows": [
+   {
+    "name": "40m",
+    "state": "active",
+    "users": 64,
+    "width": 200,
+    "on": "DDC 0",
+    "cost": 6.5
+   }
+  ],
+  "gps": {
+   "fix": "tracking",
+   "fixes": 0,
+   "used": 0
+  },
+  "samples": 10,
+  "snap": {
+   "fps": {
+    "mean": 0,
+    "min": 0,
+    "p50": 0,
+    "p95": 0,
+    "max": 0,
+    "n": 10
+   },
+   "views": {
+    "mean": 0,
+    "min": 0,
+    "p50": 0,
+    "p95": 0,
+    "max": 0,
+    "n": 10
+   },
+   "users": 0,
+   "ddc": -1,
+   "ask_fps": 10
+  },
+  "procs": {
+   "kweb": 80.32,
+   "kbridge": 38.66
+  },
+  "cpu_split": {
+   "us": 25.5,
+   "ni": 0.2,
+   "sy": 2.5,
+   "id": 69.2,
+   "wa": 0,
+   "hi": 0,
+   "si": 2.7,
+   "st": 0
+  },
+  "hist": {
+   "points": 1,
+   "step": 5,
+   "cpu": 30.71,
+   "cpu_max": 35.5,
+   "load": 0.96,
+   "drops_spi": 0,
+   "drops_lanes": 0,
+   "fifo_spi_max": 30.8,
+   "fifo_lanes_max": 0,
+   "net_rx": 0.69,
+   "net_tx": 13.1,
+   "net_tx_max": 13.55,
+   "gps_acq": 0.8,
+   "ecpu_acq": 15.69,
+   "ecpu_other": 10.48,
+   "events": []
+  }
+ },
+ "host_window": null,
+ "users": [
+  {
+   "id": 2,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 50.01,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.21,
+     "age_ms": {
+      "mean": 114.68,
+      "min": 105.77,
+      "p50": 108.2,
+      "p95": 148.19,
+      "max": 159.98,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.11,
+   "kbps_by": {
+    "wide_waterfall": 55.59,
+    "narrow_waterfall": 0,
+    "audio": 107.21,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 3,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 50,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.21,
+     "age_ms": {
+      "mean": 120.98,
+      "min": 80.72,
+      "p50": 120.24,
+      "p95": 126.93,
+      "max": 142.55,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.1,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 107.21,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 4,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.9,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.19,
+     "muted_pct": 0,
+     "kbps": 106.99,
+     "age_ms": {
+      "mean": 116.3,
+      "min": 105.54,
+      "p50": 107.31,
+      "p95": 147.36,
+      "max": 158.93,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.89,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.99,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 5,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 50,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.2,
+     "age_ms": {
+      "mean": 122.99,
+      "min": 85.54,
+      "p50": 125.94,
+      "p95": 130.35,
+      "max": 179.61,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.12,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 107.2,
+    "status_json": 20.33
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 6,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 50,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.2,
+     "age_ms": {
+      "mean": 122.79,
+      "min": 83.05,
+      "p50": 123.38,
+      "p95": 128.1,
+      "max": 145.96,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.1,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 107.2,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 7,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.8,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.39,
+     "muted_pct": 0,
+     "kbps": 106.78,
+     "age_ms": {
+      "mean": 115.78,
+      "min": 104.14,
+      "p50": 106.81,
+      "p95": 146.72,
+      "max": 155.95,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.7,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.78,
+    "status_json": 20.34
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 8,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 50,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0,
+     "muted_pct": 0,
+     "kbps": 107.2,
+     "age_ms": {
+      "mean": 122.58,
+      "min": 116.98,
+      "p50": 119.65,
+      "p95": 153.91,
+      "max": 166.62,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.09,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 107.2,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 9,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.8,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.4,
+     "muted_pct": 0,
+     "kbps": 106.77,
+     "age_ms": {
+      "mean": 117.07,
+      "min": 104.61,
+      "p50": 107.14,
+      "p95": 147.17,
+      "max": 167.92,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.7,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.77,
+    "status_json": 20.35
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 10,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.9,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.2,
+     "muted_pct": 0,
+     "kbps": 106.98,
+     "age_ms": {
+      "mean": 121.39,
+      "min": 112.99,
+      "p50": 116.11,
+      "p95": 155.8,
+      "max": 162.6,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.91,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.98,
+    "status_json": 20.35
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 11,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.9,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.2,
+     "muted_pct": 0,
+     "kbps": 106.98,
+     "age_ms": {
+      "mean": 115.29,
+      "min": 102.25,
+      "p50": 105.57,
+      "p95": 145.83,
+      "max": 154.07,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.88,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.98,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 12,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.8,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.4,
+     "muted_pct": 0,
+     "kbps": 106.77,
+     "age_ms": {
+      "mean": 125.34,
+      "min": 89.89,
+      "p50": 130.29,
+      "p95": 136.96,
+      "max": 151.62,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.68,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.77,
+    "status_json": 20.34
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 13,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.8,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.4,
+     "muted_pct": 0,
+     "kbps": 106.77,
+     "age_ms": {
+      "mean": 130.82,
+      "min": 91.81,
+      "p50": 132.9,
+      "p95": 139.44,
+      "max": 154.23,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.66,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.77,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 14,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.9,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.21,
+     "muted_pct": 0,
+     "kbps": 106.98,
+     "age_ms": {
+      "mean": 116.67,
+      "min": 106.03,
+      "p50": 108.79,
+      "p95": 149.81,
+      "max": 170.28,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.87,
+   "kbps_by": {
+    "wide_waterfall": 55.58,
+    "narrow_waterfall": 0,
+    "audio": 106.98,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 15,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 50,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.01,
+     "muted_pct": 0,
+     "kbps": 107.19,
+     "age_ms": {
+      "mean": 125.98,
+      "min": 121.9,
+      "p50": 124.31,
+      "p95": 137.9,
+      "max": 171.21,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.11,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 107.19,
+    "status_json": 20.34
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 16,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.9,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.21,
+     "muted_pct": 0,
+     "kbps": 106.98,
+     "age_ms": {
+      "mean": 120.04,
+      "min": 96.06,
+      "p50": 127.85,
+      "p95": 143.11,
+      "max": 160.05,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.87,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.98,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 17,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.99,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.01,
+     "muted_pct": 0,
+     "kbps": 107.19,
+     "age_ms": {
+      "mean": 122.74,
+      "min": 115.28,
+      "p50": 117.64,
+      "p95": 157.75,
+      "max": 175.51,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.08,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 107.19,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 18,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.21,
+     "muted_pct": 0,
+     "kbps": 106.97,
+     "age_ms": {
+      "mean": 117.22,
+      "min": 104.3,
+      "p50": 106.94,
+      "p95": 147,
+      "max": 157.44,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.86,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.97,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 19,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.8,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.41,
+     "muted_pct": 0,
+     "kbps": 106.76,
+     "age_ms": {
+      "mean": 118.19,
+      "min": 103.83,
+      "p50": 106.54,
+      "p95": 147,
+      "max": 169.28,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.65,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.76,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 20,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.79,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.41,
+     "muted_pct": 0,
+     "kbps": 106.76,
+     "age_ms": {
+      "mean": 117.63,
+      "min": 105.15,
+      "p50": 107.68,
+      "p95": 147.94,
+      "max": 170.74,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.65,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.76,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 21,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.21,
+     "muted_pct": 0,
+     "kbps": 106.97,
+     "age_ms": {
+      "mean": 121.91,
+      "min": 118.38,
+      "p50": 120.79,
+      "p95": 127.9,
+      "max": 171.57,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.86,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.97,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 22,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.99,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.02,
+     "muted_pct": 0,
+     "kbps": 107.18,
+     "age_ms": {
+      "mean": 127.23,
+      "min": 123.43,
+      "p50": 125.78,
+      "p95": 138.33,
+      "max": 171.71,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.07,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 107.18,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 23,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.22,
+     "muted_pct": 0,
+     "kbps": 106.97,
+     "age_ms": {
+      "mean": 117.86,
+      "min": 105.22,
+      "p50": 107.91,
+      "p95": 148.44,
+      "max": 158.33,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.87,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.97,
+    "status_json": 20.33
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 24,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.79,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.41,
+     "muted_pct": 0,
+     "kbps": 106.76,
+     "age_ms": {
+      "mean": 121.76,
+      "min": 100.12,
+      "p50": 104.76,
+      "p95": 144.41,
+      "max": 165.75,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.64,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.76,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 25,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.79,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.42,
+     "muted_pct": 0,
+     "kbps": 106.75,
+     "age_ms": {
+      "mean": 127.42,
+      "min": 106.73,
+      "p50": 110.88,
+      "p95": 150.69,
+      "max": 166.62,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.64,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.75,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 26,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.22,
+     "muted_pct": 0,
+     "kbps": 106.97,
+     "age_ms": {
+      "mean": 119.78,
+      "min": 115.08,
+      "p50": 118.01,
+      "p95": 130.12,
+      "max": 168.2,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.85,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.97,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 27,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.22,
+     "muted_pct": 0,
+     "kbps": 106.96,
+     "age_ms": {
+      "mean": 118.11,
+      "min": 112.72,
+      "p50": 115.51,
+      "p95": 134.73,
+      "max": 165.9,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.85,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.96,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 28,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.22,
+     "muted_pct": 0,
+     "kbps": 106.96,
+     "age_ms": {
+      "mean": 118.05,
+      "min": 106.49,
+      "p50": 109.67,
+      "p95": 150.48,
+      "max": 159.51,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.88,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.96,
+    "status_json": 20.35
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 29,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.99,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.03,
+     "muted_pct": 0,
+     "kbps": 107.17,
+     "age_ms": {
+      "mean": 118.35,
+      "min": 108.02,
+      "p50": 110.73,
+      "p95": 151.08,
+      "max": 172.87,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.05,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 107.17,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 30,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.79,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.42,
+     "muted_pct": 0,
+     "kbps": 106.75,
+     "age_ms": {
+      "mean": 123.24,
+      "min": 97.01,
+      "p50": 138.25,
+      "p95": 143.1,
+      "max": 161.96,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.66,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.75,
+    "status_json": 20.35
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 31,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.79,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.42,
+     "muted_pct": 0,
+     "kbps": 106.75,
+     "age_ms": {
+      "mean": 132.98,
+      "min": 94.57,
+      "p50": 135.92,
+      "p95": 143.18,
+      "max": 157.87,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.63,
+   "kbps_by": {
+    "wide_waterfall": 55.57,
+    "narrow_waterfall": 0,
+    "audio": 106.75,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 32,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.23,
+     "muted_pct": 0,
+     "kbps": 106.96,
+     "age_ms": {
+      "mean": 119.03,
+      "min": 103.87,
+      "p50": 107.08,
+      "p95": 147.55,
+      "max": 156.49,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.83,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.96,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 33,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.23,
+     "muted_pct": 0,
+     "kbps": 106.96,
+     "age_ms": {
+      "mean": 118.89,
+      "min": 112.11,
+      "p50": 114.28,
+      "p95": 153.79,
+      "max": 164.11,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.83,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.96,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 34,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.89,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.23,
+     "muted_pct": 0,
+     "kbps": 106.96,
+     "age_ms": {
+      "mean": 121.68,
+      "min": 99.9,
+      "p50": 109.98,
+      "p95": 145.15,
+      "max": 161.73,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.83,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.96,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 35,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.79,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.43,
+     "muted_pct": 0,
+     "kbps": 106.74,
+     "age_ms": {
+      "mean": 127.2,
+      "min": 112.11,
+      "p50": 115.56,
+      "p95": 155.88,
+      "max": 170.3,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.62,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.74,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 36,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.23,
+     "muted_pct": 0,
+     "kbps": 106.95,
+     "age_ms": {
+      "mean": 124.76,
+      "min": 96.1,
+      "p50": 137.03,
+      "p95": 143.94,
+      "max": 157.95,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.84,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.95,
+    "status_json": 20.33
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 37,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.79,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.43,
+     "muted_pct": 0,
+     "kbps": 106.74,
+     "age_ms": {
+      "mean": 120.22,
+      "min": 106.64,
+      "p50": 109.38,
+      "p95": 149.95,
+      "max": 170.94,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.61,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.74,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 38,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.78,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.43,
+     "muted_pct": 0,
+     "kbps": 106.74,
+     "age_ms": {
+      "mean": 120.21,
+      "min": 108.12,
+      "p50": 110.69,
+      "p95": 151.38,
+      "max": 172.37,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.61,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.74,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 40,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.78,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.43,
+     "muted_pct": 0,
+     "kbps": 106.74,
+     "age_ms": {
+      "mean": 130.05,
+      "min": 104.8,
+      "p50": 145.71,
+      "p95": 150.6,
+      "max": 163.59,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.63,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.74,
+    "status_json": 20.33
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 41,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.98,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.04,
+     "muted_pct": 0,
+     "kbps": 107.16,
+     "age_ms": {
+      "mean": 124.39,
+      "min": 82.02,
+      "p50": 123.58,
+      "p95": 130.88,
+      "max": 173.28,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.03,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 107.16,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 42,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.98,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.04,
+     "muted_pct": 0,
+     "kbps": 107.16,
+     "age_ms": {
+      "mean": 124.98,
+      "min": 119.32,
+      "p50": 122,
+      "p95": 155.66,
+      "max": 166.69,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.03,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 107.16,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 43,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.78,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.44,
+     "muted_pct": 0,
+     "kbps": 106.73,
+     "age_ms": {
+      "mean": 122.72,
+      "min": 106.27,
+      "p50": 109.44,
+      "p95": 149.84,
+      "max": 170.14,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.6,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.73,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 44,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.24,
+     "muted_pct": 0,
+     "kbps": 106.94,
+     "age_ms": {
+      "mean": 120.75,
+      "min": 103.66,
+      "p50": 106.72,
+      "p95": 147.79,
+      "max": 165.35,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.81,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.94,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 45,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.24,
+     "muted_pct": 0,
+     "kbps": 106.94,
+     "age_ms": {
+      "mean": 131,
+      "min": 101.66,
+      "p50": 142.97,
+      "p95": 150.44,
+      "max": 167.09,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.84,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.94,
+    "status_json": 20.34
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 46,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.24,
+     "muted_pct": 0,
+     "kbps": 106.94,
+     "age_ms": {
+      "mean": 119.7,
+      "min": 114.75,
+      "p50": 117.15,
+      "p95": 136.42,
+      "max": 166.44,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.83,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.94,
+    "status_json": 20.34
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 47,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.24,
+     "muted_pct": 0,
+     "kbps": 106.94,
+     "age_ms": {
+      "mean": 121.89,
+      "min": 102.03,
+      "p50": 105.72,
+      "p95": 146.4,
+      "max": 163.94,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.8,
+   "kbps_by": {
+    "wide_waterfall": 55.56,
+    "narrow_waterfall": 0,
+    "audio": 106.94,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 48,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.78,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.44,
+     "muted_pct": 0,
+     "kbps": 106.73,
+     "age_ms": {
+      "mean": 123.26,
+      "min": 101,
+      "p50": 106.61,
+      "p95": 145.3,
+      "max": 164.78,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.61,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.73,
+    "status_json": 20.33
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 49,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.98,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.05,
+     "muted_pct": 0,
+     "kbps": 107.15,
+     "age_ms": {
+      "mean": 125.04,
+      "min": 82.58,
+      "p50": 124.03,
+      "p95": 133.29,
+      "max": 173.52,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 183.01,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 107.15,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 50,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.78,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.44,
+     "muted_pct": 0,
+     "kbps": 106.72,
+     "age_ms": {
+      "mean": 122.04,
+      "min": 105.93,
+      "p50": 108.79,
+      "p95": 150.05,
+      "max": 169.77,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.6,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.72,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 51,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.25,
+     "muted_pct": 0,
+     "kbps": 106.94,
+     "age_ms": {
+      "mean": 120.49,
+      "min": 114.5,
+      "p50": 117.33,
+      "p95": 152.26,
+      "max": 166.65,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.79,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.94,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 52,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.78,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.45,
+     "muted_pct": 0,
+     "kbps": 106.72,
+     "age_ms": {
+      "mean": 128.5,
+      "min": 93.33,
+      "p50": 135.6,
+      "p95": 143.9,
+      "max": 157.04,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.58,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.72,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 53,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.88,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.25,
+     "muted_pct": 0,
+     "kbps": 106.93,
+     "age_ms": {
+      "mean": 120.45,
+      "min": 111.77,
+      "p50": 114.93,
+      "p95": 154.76,
+      "max": 163.76,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.98,
+   "rows_narrow_ps": 0,
+   "kbps": 182.81,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.93,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 54,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.25,
+     "muted_pct": 0,
+     "kbps": 106.93,
+     "age_ms": {
+      "mean": 126.25,
+      "min": 95.67,
+      "p50": 137.49,
+      "p95": 146.34,
+      "max": 158.83,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.81,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.93,
+    "status_json": 20.33
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 55,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.25,
+     "muted_pct": 0,
+     "kbps": 106.93,
+     "age_ms": {
+      "mean": 122.16,
+      "min": 116.52,
+      "p50": 119.6,
+      "p95": 140.24,
+      "max": 168.53,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.79,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.93,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 56,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.97,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.06,
+     "muted_pct": 0,
+     "kbps": 107.14,
+     "age_ms": {
+      "mean": 122.42,
+      "min": 117.64,
+      "p50": 120.62,
+      "p95": 136.37,
+      "max": 169.57,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 183,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 107.14,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 57,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.25,
+     "muted_pct": 0,
+     "kbps": 106.93,
+     "age_ms": {
+      "mean": 126.47,
+      "min": 121.6,
+      "p50": 124.72,
+      "p95": 140.4,
+      "max": 173.6,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.79,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.93,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 58,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.26,
+     "muted_pct": 0,
+     "kbps": 106.93,
+     "age_ms": {
+      "mean": 120.92,
+      "min": 105.13,
+      "p50": 109.59,
+      "p95": 150.15,
+      "max": 161.01,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.8,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.93,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 59,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.77,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.45,
+     "muted_pct": 0,
+     "kbps": 106.71,
+     "age_ms": {
+      "mean": 122.18,
+      "min": 103.94,
+      "p50": 108.37,
+      "p95": 148.5,
+      "max": 167.16,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.57,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.71,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 60,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 506,
+     "fps": 49.97,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.06,
+     "muted_pct": 0,
+     "kbps": 107.14,
+     "age_ms": {
+      "mean": 128.66,
+      "min": 87,
+      "p50": 128.46,
+      "p95": 139.58,
+      "max": 177.1,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.99,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 107.14,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 61,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.26,
+     "muted_pct": 0,
+     "kbps": 106.92,
+     "age_ms": {
+      "mean": 121.76,
+      "min": 114.6,
+      "p50": 117.78,
+      "p95": 156.04,
+      "max": 166.13,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.78,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.92,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 62,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.26,
+     "muted_pct": 0,
+     "kbps": 106.92,
+     "age_ms": {
+      "mean": 121.02,
+      "min": 110.39,
+      "p50": 114.4,
+      "p95": 154.76,
+      "max": 162.01,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.77,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.92,
+    "status_json": 20.31
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 63,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 504,
+     "fps": 49.77,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.46,
+     "muted_pct": 0,
+     "kbps": 106.71,
+     "age_ms": {
+      "mean": 127.99,
+      "min": 96.85,
+      "p50": 138.63,
+      "p95": 144,
+      "max": 160.55,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.58,
+   "kbps_by": {
+    "wide_waterfall": 55.55,
+    "narrow_waterfall": 0,
+    "audio": 106.71,
+    "status_json": 20.33
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 64,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.26,
+     "muted_pct": 0,
+     "kbps": 106.92,
+     "age_ms": {
+      "mean": 121.14,
+      "min": 112.08,
+      "p50": 116.04,
+      "p95": 155.94,
+      "max": 163.81,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.77,
+   "kbps_by": {
+    "wide_waterfall": 55.54,
+    "narrow_waterfall": 0,
+    "audio": 106.92,
+    "status_json": 20.3
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 65,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.26,
+     "muted_pct": 0,
+     "kbps": 106.92,
+     "age_ms": {
+      "mean": 135.12,
+      "min": 94.54,
+      "p50": 134.48,
+      "p95": 146.1,
+      "max": 177.48,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.8,
+   "kbps_by": {
+    "wide_waterfall": 55.54,
+    "narrow_waterfall": 0,
+    "audio": 106.92,
+    "status_json": 20.34
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  },
+  {
+   "id": 66,
+   "src": -2,
+   "own": false,
+   "vfos": [
+    {
+     "id": 0,
+     "mode": "usb",
+     "codec": "adpcm",
+     "frames": 505,
+     "fps": 49.87,
+     "gaps": 0,
+     "loss_pct": 0,
+     "short_pct": 0.26,
+     "muted_pct": 0,
+     "kbps": 106.92,
+     "age_ms": {
+      "mean": 125.4,
+      "min": 99.47,
+      "p50": 139.61,
+      "p95": 147.56,
+      "max": 162.38,
+      "n": 126
+     }
+    }
+   ],
+   "rows_wide_ps": 9.97,
+   "rows_narrow_ps": 0,
+   "kbps": 182.78,
+   "kbps_by": {
+    "wide_waterfall": 55.54,
+    "narrow_waterfall": 0,
+    "audio": 106.92,
+    "status_json": 20.32
+   },
+   "full_rows": {
+    "wide": 3,
+    "narrow": 0
+   },
+   "px": 1024,
+   "notes": [],
+   "closed": false
+  }
+ ],
+ "quality": {
+  "listeners": 64,
+  "vfos": 64,
+  "worst_short_pct": 0.46,
+  "worst_loss_pct": 0,
+  "mean_fps": 49.88,
+  "parked_vfos": 0,
+  "audio_age_ms_p50": 118.69,
+  "audio_age_ms_p95": 157.75,
+  "rows_wide_ps": 9.98,
+  "rows_narrow_ps": 0,
+  "kbps_per_listener": 182.82,
+  "degraded": false
+ },
+ "last": {
+  "windows": [
+   {
+    "name": "40m",
+    "width": 200
+   }
+  ],
+  "hostTaps": [],
+  "vfos": [
+   {
+    "f": 7030000,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7116525,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7063049,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7149574,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7096099,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7042624,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7129148,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7075673,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7162198,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7108723,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7055247,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7141772,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7088297,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7034822,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7121346,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7067871,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7154396,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7100921,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7047445,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7133970,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7080495,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7167020,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7113544,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7060069,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7146594,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7093119,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7039643,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7126168,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7072693,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7159218,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7105742,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7052267,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7138792,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7085317,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7031841,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7118366,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7064891,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7151416,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7097940,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7044465,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7130990,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7077515,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7164039,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7110564,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7057089,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7143614,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7090138,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7036663,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7123188,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7069713,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7156237,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7102762,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7049287,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7135812,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7082336,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7168861,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7115386,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7061911,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7148435,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7094960,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7041485,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7128010,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7074534,
+    "mode": "usb",
+    "codec": "adpcm"
+   },
+   {
+    "f": 7161059,
+    "mode": "usb",
+    "codec": "adpcm"
+   }
+  ],
+  "users": 65
+ },
+ "ramp": {
+  "admitted": 64,
+  "stop": {
+   "at": null,
+   "what": "end",
+   "reason": "ramp ended at 64 listeners",
+   "class": "cap"
+  },
+  "steps": [
+   {
+    "n": 1,
+    "busy": 10.5,
+    "free": 94.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.51,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 2,
+    "busy": 5.3,
+    "free": 92.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.76,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 3,
+    "busy": 6.6,
+    "free": 90.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.5,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 4,
+    "busy": 11,
+    "free": 89.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.28,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 5,
+    "busy": 7.5,
+    "free": 88.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.51,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 6,
+    "busy": 8.3,
+    "free": 86.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.52,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 7,
+    "busy": 11.6,
+    "free": 84.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.76,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 8,
+    "busy": 9.6,
+    "free": 84,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.27,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 9,
+    "busy": 9.4,
+    "free": 81.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.77,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 10,
+    "busy": 9.6,
+    "free": 80.4,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.76,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 11,
+    "busy": 12.1,
+    "free": 80.2,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.51,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 12,
+    "busy": 10.4,
+    "free": 77.4,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.76,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 13,
+    "busy": 10.3,
+    "free": 76.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.26,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 14,
+    "busy": 14,
+    "free": 76.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.25,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 15,
+    "busy": 9.8,
+    "free": 74.2,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.79,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 16,
+    "busy": 10.9,
+    "free": 72.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.78,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 17,
+    "busy": 16.4,
+    "free": 72.6,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.53,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 18,
+    "busy": 11.6,
+    "free": 70.6,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.79,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 19,
+    "busy": 12,
+    "free": 68.9,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.27,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 20,
+    "busy": 15.1,
+    "free": 68.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.02,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 21,
+    "busy": 13.5,
+    "free": 67.8,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.54,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 22,
+    "busy": 13.5,
+    "free": 65,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.79,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 23,
+    "busy": 15.6,
+    "free": 64.8,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.78,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 24,
+    "busy": 15.8,
+    "free": 64.6,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.27,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 25,
+    "busy": 12.5,
+    "free": 63.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.03,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 26,
+    "busy": 13.8,
+    "free": 62.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.53,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 27,
+    "busy": 18.8,
+    "free": 62.8,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.52,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 28,
+    "busy": 13,
+    "free": 61.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.29,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 29,
+    "busy": 14.8,
+    "free": 60.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.54,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 30,
+    "busy": 20.4,
+    "free": 60.2,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.54,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 31,
+    "busy": 14.1,
+    "free": 58.6,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.8,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 32,
+    "busy": 13.5,
+    "free": 59.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.54,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 33,
+    "busy": 19.8,
+    "free": 58.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.79,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 34,
+    "busy": 15.1,
+    "free": 57.8,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.27,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 35,
+    "busy": 13.9,
+    "free": 57.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.54,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 36,
+    "busy": 18.3,
+    "free": 56.9,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.78,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 37,
+    "busy": 19.1,
+    "free": 53.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.76,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 38,
+    "busy": 14.8,
+    "free": 53.9,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.55,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 39,
+    "busy": 16.9,
+    "free": 54,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.79,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 40,
+    "busy": 22.4,
+    "free": 51.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.56,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 41,
+    "busy": 15,
+    "free": 50.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.79,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 42,
+    "busy": 16.5,
+    "free": 49.8,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.56,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 43,
+    "busy": 24.9,
+    "free": 49,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.56,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 44,
+    "busy": 16.9,
+    "free": 48.4,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.79,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 45,
+    "busy": 18.6,
+    "free": 47.5,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.55,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 46,
+    "busy": 24.5,
+    "free": 45.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.52,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 47,
+    "busy": 19,
+    "free": 44.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.52,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 48,
+    "busy": 19.1,
+    "free": 44,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.26,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 49,
+    "busy": 23.8,
+    "free": 44.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.28,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 50,
+    "busy": 23.8,
+    "free": 41.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.29,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 51,
+    "busy": 20.5,
+    "free": 42.7,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.54,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 52,
+    "busy": 22.5,
+    "free": 42.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.3,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 53,
+    "busy": 28,
+    "free": 38.4,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 1.06,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 54,
+    "busy": 22.1,
+    "free": 38.9,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 1.06,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 55,
+    "busy": 21.3,
+    "free": 38.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.55,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 56,
+    "busy": 29.8,
+    "free": 36.1,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.3,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 57,
+    "busy": 20.8,
+    "free": 36.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.82,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 58,
+    "busy": 21.4,
+    "free": 36.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.29,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 59,
+    "busy": 29.5,
+    "free": 34.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.58,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 60,
+    "busy": 23.5,
+    "free": 32.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.57,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 61,
+    "busy": 22.5,
+    "free": 32.8,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.58,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 62,
+    "busy": 28,
+    "free": 31.4,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.54,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 63,
+    "busy": 24.6,
+    "free": 29.3,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.57,
+    "worst_loss_pct": 0,
+    "degraded": false
+   },
+   {
+    "n": 64,
+    "busy": 22.9,
+    "free": 29.4,
+    "spi": 8.9,
+    "lanes": 0,
+    "ddcs": 1,
+    "worst_short_pct": 0.56,
+    "worst_loss_pct": 0,
+    "degraded": false
+   }
+  ],
+  "degraded_while_admitting": []
+ },
+ "stop": {
+  "at": null,
+  "what": "end",
+  "reason": "ramp ended at 64 listeners",
+  "class": "cap"
+ },
+ "failures": [
+  {
+   "at": null,
+   "what": "end",
+   "reason": "ramp ended at 64 listeners",
+   "class": "cap"
+  }
+ ],
+ "limit": {
+  "hit": true,
+  "kind": "refused",
+  "resource": "unknown",
+  "name": "unclassified: ramp ended at 64 listeners",
+  "detail": "ramp ended at 64 listeners",
+  "via": null,
+  "cap": null,
+  "also": []
+ },
+ "evidence": [
+  {
+   "kind": "refused",
+   "what": "end",
+   "res": null,
+   "detail": "ramp ended at 64 listeners"
+  }
+ ],
+ "utilisation": [
+  {
+   "res": "cpu",
+   "name": "Beagle CPU (one 1 GHz Cortex-A8 core)",
+   "used": 35.55,
+   "max": 100,
+   "unit": "% (p95 of 1 s)",
+   "pct": 35.6,
+   "note": "CPU guard off"
+  },
+  {
+   "res": "fifo",
+   "name": "FPGA FIFOs / DDR rings (drained by the PRUs; whole groups dropped)",
+   "used": 30.8,
+   "max": 100,
+   "unit": "% full (max)",
+   "pct": 30.8,
+   "note": "groups dropped: SPI 0, lanes 0"
+  },
+  {
+   "res": "spi",
+   "name": "SPI link (McSPI at 48 MHz; kbridge budget spi_max)",
+   "used": 8.94,
+   "max": 52,
+   "unit": "Mbit/s",
+   "pct": 17.2,
+   "note": "planned 8.89, measured 8.94"
+  },
+  {
+   "res": "eth_tx",
+   "name": "Beagle Ethernet transmit (100 Mbit/s)",
+   "used": 13.55,
+   "max": 100,
+   "unit": "Mbit/s (max of 5 s)",
+   "pct": 13.6
+  },
+  {
+   "res": "total",
+   "name": "Ethernet (100 Mbit/s; kbridge budget 87 Mbit/s for both links)",
+   "used": 8.89,
+   "max": 87,
+   "unit": "Mbit/s",
+   "pct": 10.2
+  },
+  {
+   "res": "ddcs",
+   "name": "FPGA DDCs (13: the XC7A35T is ~97 % full)",
+   "used": 1,
+   "max": 13,
+   "unit": "DDCs",
+   "pct": 7.7,
+   "note": "0:web"
+  },
+  {
+   "res": "fir",
+   "name": "FPGA shared FIR (~10 clocks per output: ~6.7 M outputs/s for all DDCs)",
+   "used": 0.13,
+   "max": 6.67,
+   "unit": "M outputs/s",
+   "pct": 2
+  },
+  {
+   "res": "narrow",
+   "name": "FPGA narrow DDCs (only DDCs 0-3 decimate past R 256)",
+   "used": 0,
+   "max": 4,
+   "unit": "DDCs",
+   "pct": 0
+  }
+ ],
+ "cpu_breakdown": {
+  "kweb demodulator: USB": 59.55,
+  "kbridge: stream drain, decode of web groups, host forwarding, GPS": 38.66,
+  "kweb users: networking, waterfall rows, status": 18.9,
+  "kweb sources: 40m (200 kHz)": 1.88
+ },
+ "limit_line": "unclassified: ramp ended at 64 listeners"
+}

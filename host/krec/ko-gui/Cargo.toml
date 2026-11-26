@@ -1,0 +1,14 @@
+[package]
+name = "ko-gui"
+description = "What krec and kdiversity share: the waterfall, spectrum and tuner, the demodulator controls, the audio mixer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ko-dsp = { path = "../ko-dsp" }
+ko-nr = { path = "../ko-nr" }
+serde = { version = "1", features = ["derive"] }
+eframe = { version = "0.37", features = ["persistence"] }
+cpal = "0.18"
+rustfft = "6"

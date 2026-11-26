@@ -1,0 +1,38 @@
+{
+ "started": "2026-12-01T17:26:45.387Z",
+ "suites": [
+  "kiwilike",
+  "kiwilike12",
+  "kiwialong"
+ ],
+ "options": {
+  "measure": 15,
+  "settle": 5,
+  "hold": 10,
+  "dwell": 3,
+  "dwellQ": 8,
+  "dwellHost": 3,
+  "settleStep": 3,
+  "measureStep": 8,
+  "kbSettle": 45,
+  "px": 1024
+ },
+ "kiwi_version": "6892da9-dirty",
+ "runs": [
+  "kiwilike.none.ownrand.usb-adpcm.u9.zoomown",
+  "kiwilike.none.ownrand.usb-adpcm.u9.zoomaway",
+  "kiwilike.none.ownrand.usb-adpcm.u9.zoomhalf",
+  "kiwilike.none.ownrand.usb-adpcm.zoomhalf.max",
+  "kiwilike12.none.ownrand.usb-adpcm.zoomhalf.r12.max",
+  "kiwialong.none.kiwialong.usb-adpcm.max",
+  "kiwialong.none.kiwialong.usb-adpcm.slack5.max",
+  "kiwilike.hp1x192.ownrand.usb-adpcm.u9.zoomhalf",
+  "kiwilike12.hp1x192.ownrand.usb-adpcm.u9.zoomown.r12",
+  "kiwilike12.hp1x192.ownrand.usb-adpcm.u9.zoomaway.r12",
+  "kiwilike12.hp1x192.ownrand.usb-adpcm.u9.zoomhalf.r12",
+  "kiwilike12.hp1x192.ownrand.usb-adpcm.zoomhalf.r12.max",
+  "kiwialong.hp1x192.kiwialong.usb-adpcm.max",
+  "kiwialong.hp1x192.kiwialong.usb-adpcm.slack5.max",
+  "kiwilike12.hp1x96.ownrand.usb-adpcm.u9.zoomhalf.r12"
+ ]
+}

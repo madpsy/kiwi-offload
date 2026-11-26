@@ -1,0 +1,21 @@
+{
+ "per_host": {
+  "hp10x192": {
+   "label": "HPSDR 10 × 192 kHz",
+   "idle": null,
+   "a": 59.06,
+   "per_listener": 4.76,
+   "from": "usecases14.hp10x192.band40.usb-adpcm.hpsdr"
+  },
+  "none": {
+   "label": "no host",
+   "idle": null,
+   "a": 23.27,
+   "per_listener": 4.19,
+   "from": "usecases14.none.shared.usb-adpcm.webonly"
+  }
+ },
+ "per_profile": {},
+ "sources": {},
+ "baseline_idle": null
+}

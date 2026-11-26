@@ -1,0 +1,22 @@
+{
+ "started": "2026-12-01T15:43:02.818Z",
+ "suites": [
+  "ramps"
+ ],
+ "options": {
+  "measure": 15,
+  "settle": 5,
+  "hold": 10,
+  "dwell": 3,
+  "dwellQ": 8,
+  "dwellHost": 3,
+  "settleStep": 3,
+  "measureStep": 8,
+  "kbSettle": 45,
+  "px": 1024
+ },
+ "kiwi_version": "4bbde0c-dirty",
+ "runs": [
+  "ramps.none.band40.sas-opus_hq"
+ ]
+}
