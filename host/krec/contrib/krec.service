@@ -1,0 +1,31 @@
+# krec as a Linux service (systemd): records from a kiwi-offload KiwiSDR with a configuration saved in krec's GUI.
+#
+#   1. Save a configuration on krec's Record tab (or copy its .json here), e.g. /etc/krec/contest.json
+#      (krec configs lists the saved ones: they are in ~/.config/krec/configs/ of the user who saved them).
+#   2. Copy this file to /etc/systemd/system/krec.service and set User, the krec path, the configuration.
+#   3. sudo systemctl daemon-reload && sudo systemctl enable --now krec
+#      journalctl -u krec -f        (progress every 2 s: levels, loss, the stream's Mbit/s)
+#
+# systemctl stop sends SIGTERM: krec closes every file cleanly. If the Kiwi is busy (another PC program has it),
+# unreachable, or the disk falls below the configuration's free-space limit, krec exits and systemd tries again.
+
+[Unit]
+Description=krec: record amateur bands from a kiwi-offload KiwiSDR
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=krec
+ExecStart=/usr/local/bin/krec record --config /etc/krec/contest.json
+# or, to follow the schedules made in the GUI (in this user's ~/.config/krec/schedules.json):
+# ExecStart=/usr/local/bin/krec schedule
+# (options after --config override it, e.g. --dir /srv/recordings --format kiq --min-free-gb 50)
+Restart=on-failure
+RestartSec=15
+TimeoutStopSec=30
+KillSignal=SIGTERM
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

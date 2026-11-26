@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- krec as a macOS background job (launchd): records from a kiwi-offload KiwiSDR with a configuration saved in
+     krec's GUI, from login (or boot, as a LaunchDaemon), and starts again if it stops for any reason but a clean exit.
+
+       1. Save a configuration on krec's Record tab ("My Kiwi" below: krec configs lists them).
+       2. Set the path to krec and the configuration's name below, then:
+            cp uk.krec.record.plist ~/Library/LaunchAgents/
+            launchctl load ~/Library/LaunchAgents/uk.krec.record.plist
+       3. Stop:  launchctl unload ~/Library/LaunchAgents/uk.krec.record.plist   (SIGTERM: every file closed cleanly)
+          Log:   tail -f /tmp/krec.log
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>uk.krec.record</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/krec</string>
+        <string>record</string>
+        <string>--config</string>
+        <string>My Kiwi</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+    <key>ThrottleInterval</key>
+    <integer>15</integer>
+    <key>ExitTimeOut</key>
+    <integer>30</integer>
+    <key>StandardOutPath</key>
+    <string>/tmp/krec.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/krec.log</string>
+</dict>
+</plist>

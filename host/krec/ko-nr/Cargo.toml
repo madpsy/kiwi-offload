@@ -1,0 +1,13 @@
+[package]
+name = "ko-nr"
+description = "Noise reduction for demodulated audio: HamNoise's neural networks for CW and for voice (third_party/hamnoise), built in"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "build.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[build-dependencies]
+cc = "1"

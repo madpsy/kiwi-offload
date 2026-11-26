@@ -1,0 +1,2 @@
+# the decoders copied in by sync.sh are part of the source (the repository ignores vendor/ elsewhere)
+!vendor/

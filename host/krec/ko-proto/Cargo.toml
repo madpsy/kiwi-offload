@@ -1,0 +1,11 @@
+[package]
+name = "ko-proto"
+description = "kbridge's host protocol: slice requests, the UDP stream, block-floating-point decoding, sample timing"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+socket2 = { version = "0.5", features = ["all"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

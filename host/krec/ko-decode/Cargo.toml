@@ -1,0 +1,16 @@
+[package]
+name = "ko-decode"
+description = "ubersdr_wsprd's decoders (FT8, FT4, FT2 with FT8's neural network; FST4W, WSPR) built in, for decoding recordings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+build = "build.rs"
+links = "ko_decode"
+
+[dependencies]
+
+[build-dependencies]
+cc = { version = "1", features = ["parallel"] }
+# (ONNX Runtime's library, kept gzipped in third_party: unpacked and checked in pure Rust, so any OS builds it)
+flate2 = "1"
+sha2 = "0.10"
